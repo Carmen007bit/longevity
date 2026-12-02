@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: USP auswählen
+Nächster Schritt: Claim/Bio und Kernbotschaft auswählen
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -228,7 +228,11 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 
 ### Marke
 - Name / Handles / Domain: zurückgestellt bis nach Phase 6. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
-- USP: {{…}}
+- USP (Leitsatz): Wir erklären die Wissenschaft hinter Peptiden und Longevity so spannend, dass man zuhört, und so ehrlich, dass man selbst entscheiden kann. Jedes Thema bekommt eine klare Einordnung: Was ist am Menschen belegt, was nur im Tierversuch, was ist Marketing?
+  - Kern: „Verstehen statt nachmachen“ – jedes Reel erklärt einen Mechanismus, nicht nur ein Ergebnis
+  - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
+  - Verpackung: spannend erzählt, Animation statt Gesicht
+  - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
 - Claim / Bio: {{…}}
 - Intro / Kernbotschaft: {{…}}
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
