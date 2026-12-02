@@ -7,11 +7,11 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 1 – Ziele und Rahmen
-Nächster Schritt: Phase 1 abschließen (12-Monats-Ziel, Zeit/Woche, Stimme im Reel), dann Phase 2 – Vorbilder
+Aktuelle Phase: 2 – Vorbild- und Marktanalyse
+Nächster Schritt: Carmen nennt 3–5 Vorbilder; Claude recherchiert weitere und analysiert
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
-- [ ] Phase 1 – Ziele und Rahmen
+- [x] Phase 1 – Ziele und Rahmen (2026-12-02)
 - [ ] Phase 2 – Vorbild- und Marktanalyse
 - [ ] Phase 3 – Positionierung (Interview)
 - [ ] Phase 4 – Name, Handles, Domain
@@ -220,7 +220,10 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Markentyp: faceless (kein Gesicht vor der Kamera)
 - Reihenfolge: zuerst Reichweite, Monetarisierung später (Phase 15)
 - Workflow: wie bei „Carmen kann KI“ (siehe „Workflow und Tools“)
-- {{offen: konkretes 12-Monats-Ziel, Zeit/Woche, Stimme im Reel (eigene / KI / nur Text), was die Marke nicht sein soll}}
+- Ziel in 6 Monaten: 5.000 Follower auf Instagram + Warteliste für die Masterclass
+- Stimme im Reel: KI-Stimme, dazu Text-Overlays und Musik
+- Zeit: 5 Stunden pro Monat (Carmen) → Produktion muss weitgehend von Claude und den Tools kommen; Carmens Zeit geht in Freigabe und Input
+- Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
 - Name / Handles / Domain: {{…}}
@@ -267,9 +270,14 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 {{…}}
 
 ### Bewusst nicht
-{{Was die Marke ausdrücklich nicht macht – nur, wenn es Wiederholungen verhindert}}
+- Keine Dosierungen, keine Bezugsquellen, keine Anwendungsempfehlungen
+- Kein Anti-Peptid-Bashing: einordnen statt verteufeln
+- Keine KI-generierten Ärzte oder Experten-Figuren
 
 ### Offene Punkte
 - Name (bewusst zurückgestellt bis Phase 4)
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
+- Community-Building: Ziel oder bewusst nicht? (Antwort von Carmen unklar)
+- KI-Stimme: Kennzeichnungspflicht auf Instagram / nach EU-Recht prüfen
+- Machbarkeit 5.000 Follower in 6 Monaten bei 5 h/Monat: Posting-Frequenz in Phase 6 festlegen
