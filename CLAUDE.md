@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Phase 3, Frage 3 – Themen (Kern, Rand, Tabu)
+Nächster Schritt: Phase 3, Frage 4 – Haltung zur Branche
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -234,6 +234,10 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
 - Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
+- Themen – Kern (Start): Was Peptide sind und wie sie wirken · warum der Hype (Ozempic-Effekt, Biohacking, Social Media) · Peptide im Check (BPC-157, MOTS-c, Epitalon, GHK-Cu …) · Studienlage lesen (Zelle → Tier → Mensch → Zulassung) · News und Regulierung
+- Themen – Rand: Hormone (Wachstumshormon, IGF-1, Insulin, GLP-1) · Longevity-Grundlagen (Mitochondrien, Telomere, Zellalterung) · was Training, Schlaf, Ernährung an denselben Signalwegen bewirken · Ausdauersport und Regeneration · Frauenthemen (Zyklus, Östrogen/Progesteron, Perimenopause/Menopause, Eisen, RED-S)
+- Themen folgen der Academy: Start mit Masterclass 01 Peptide; 02 Female Endurance Science & Psychology und 03 Longevity Science (beide in Vorbereitung) werden später eigene Kernthemen → Name und Säulen nicht nur auf Peptide zuschneiden
+- Themen – Tabu: Dosierungen und Anwendungsprotokolle · Injektionsanleitungen · Heilversprechen · Vorher-nachher-Geschichten
 - Ton: {{…}}
 
 ### Säulen
@@ -288,6 +292,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
+- Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
 - KI-Stimme: Kennzeichnungspflicht auf Instagram / nach EU-Recht prüfen
 - Machbarkeit 5.000 Follower in 6 Monaten bei 5 h/Monat: Posting-Frequenz in Phase 6 festlegen
