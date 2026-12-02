@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Claim-Runde (kurze, catchy Sätze) – Carmen reagiert
+Nächster Schritt: Claim-Runde 2 (Reim/Insider/Augenzwinkern) – Carmen reagiert
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -233,13 +233,14 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
-- Claim / Bio: in Arbeit, wird zusammen mit dem Namen final. Gesetzt: „Was ist Wissenschaft, was ist Marketing?“ und „Verstehen statt nur nachmachen“. Richtung: Neugier auf den eigenen Körper – „Was passiert eigentlich in dir, wenn …?“. Muss catchy sein, nicht 08/15. Nicht in die Bio: „Peptide“, „Hype“, Auto-/Maschinen-Vergleiche
+- Claim / Bio: in Arbeit, wird zusammen mit dem Namen final. Gesetzt: „Was ist Wissenschaft, was ist Marketing?“ und „Verstehen statt nur nachmachen“. Richtung: Neugier auf den eigenen Körper – „Was passiert eigentlich in dir, wenn …?“. Muss im Kopf bleiben (gern Reim, Alliteration, Augenzwinkern), sympathisch und mitnehmend – und darf Kenner nicht unterfordern (Insider-Sprache erlaubt). Keine Anfänger-Floskeln, nicht trocken. Nicht in die Bio: „Peptide“, „Hype“, Auto-/Maschinen-Vergleiche
 - Intro / Kernbotschaft: {{…}}
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
 - Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
 - Themen – Kern (Start): Was Peptide sind und wie sie wirken · warum der Hype (Ozempic-Effekt, Biohacking, Social Media) · Peptide im Check (BPC-157, MOTS-c, Epitalon, GHK-Cu …) · Studienlage lesen (Zelle → Tier → Mensch → Zulassung) · News und Regulierung
-- Themen – Rand: Hormone (Wachstumshormon, IGF-1, Insulin, GLP-1) · Longevity-Grundlagen (Mitochondrien, Telomere, Zellalterung) · was Training, Schlaf, Ernährung an denselben Signalwegen bewirken · Ausdauersport und Regeneration · Frauenthemen (Zyklus, Östrogen/Progesteron, Perimenopause/Menopause, Eisen, RED-S)
+- Fokus: was Peptide im Körper machen, plus das Drumherum: was man bei Longevity eigentlich optimiert und wofür. Kein Allround-Wissenschaftskanal
+- Themen – Rand: Hormone nur dort, wo Peptide sie berühren (Wachstumshormon, IGF-1, Insulin, GLP-1) · Longevity-Grundlagen (Mitochondrien, Telomere, Zellalterung) · was Training, Schlaf, Ernährung an denselben Signalwegen bewirken · Ausdauersport und Regeneration · Frauenthemen (Zyklus, Östrogen/Progesteron, Perimenopause/Menopause, Eisen, RED-S)
 - Themen folgen der Academy: Start mit Masterclass 01 Peptide; 02 Female Endurance Science & Psychology und 03 Longevity Science (beide in Vorbereitung) werden später eigene Kernthemen → Name und Säulen nicht nur auf Peptide zuschneiden
 - Themen – Tabu: Dosierungen und Anwendungsprotokolle · Injektionsanleitungen · Heilversprechen · Vorher-nachher-Geschichten
 - Haltung: (1) „Das Marketing ist der Forschung voraus“ – Versprechen aus Tierstudien werden verkauft, als wären sie am Menschen belegt. (2) „Erst die Basics, dann die Feinheiten“ – Peptide zielen auf Signalwege, die Training, Schlaf und Ernährung längst beeinflussen. (3) „Frauen kommen in der Forschung zu kurz“ – die meisten Studien sind an Männern gemacht. Nebenbei: weder Hype noch Panik
