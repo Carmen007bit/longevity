@@ -233,7 +233,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
-- Claim / Bio: {{…}}
+- Claim / Bio: in Arbeit. Gesetzt: „Was ist Wissenschaft, was ist Marketing?“ und „Verstehen statt nur nachmachen“. Nicht in die Bio: „Peptide“, „Hype“. Bild von Carmen: Der Körper ist kein Auto, in das man ein neues Bauteil einbaut
 - Intro / Kernbotschaft: {{…}}
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
