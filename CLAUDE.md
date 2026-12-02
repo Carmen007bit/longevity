@@ -7,13 +7,13 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Phase 3, Frage 6 – Lieblingsformate
+Aktuelle Phase: 4 – Name, Handles, Domain
+Nächster Schritt: Carmen entscheidet, ob der Name jetzt kommt oder nach Phase 5/6; Verhältnis Kanalname ↔ Academy-Name klären
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
 - [x] Phase 2 – Vorbild- und Marktanalyse (2026-12-02, Details: `analyse/vorbilder.md`)
-- [ ] Phase 3 – Positionierung (Interview)
+- [x] Phase 3 – Positionierung (Interview) (2026-12-02)
 - [ ] Phase 4 – Name, Handles, Domain
 - [ ] Phase 5 – USP, Claim, Bio, Intro
 - [ ] Phase 6 – Content-Säulen und Kanäle
@@ -240,6 +240,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Themen – Tabu: Dosierungen und Anwendungsprotokolle · Injektionsanleitungen · Heilversprechen · Vorher-nachher-Geschichten
 - Haltung: (1) „Das Marketing ist der Forschung voraus“ – Versprechen aus Tierstudien werden verkauft, als wären sie am Menschen belegt. (2) „Erst die Basics, dann die Feinheiten“ – Peptide zielen auf Signalwege, die Training, Schlaf und Ernährung längst beeinflussen. (3) „Frauen kommen in der Forschung zu kurz“ – die meisten Studien sind an Männern gemacht. Nebenbei: weder Hype noch Panik
 - Ton: spannend erzählt wie Kurzgesagt – Doku-Substanz, aber mitreißend, damit man dranbleibt. Einstieg mit Geschichte, Zahl oder Rätsel, dann Auflösung über die Studienlage. Kein trockener Doku-Ton. Floskeln/No-Gos: in Phase 13
+- Lieblingsformate: (1) Peptid-Check – Serie mit festem Bewertungsraster und Evidenz-Note (Zelle/Tier/Mensch) (2) Hype-Story – wie wurde X zum Hype, von Entdeckung bis Studienlage (3) News-Einordnung in 60 s (4) „Ihr habt gefragt“ – Kommentarfragen als Folgereel (5) Karussell als Spickzettel zum Speichern
 
 ### Säulen
 | Säule | Inhalt | Rolle | Funnel | Anteil |
