@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Interview Phase 3, Frage 1 – Zielgruppe
+Nächster Schritt: Phase 3 – Kern der Zielgruppe und Affiliate-Frage klären, dann Problem/Wunsch der Zielgruppe
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -231,7 +231,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - USP: {{…}}
 - Claim / Bio: {{…}}
 - Intro / Kernbotschaft: {{…}}
-- Zielgruppe: {{…}}
+- Zielgruppe: drei Gruppen – (a) Neugierige ohne Vorwissen, (b) Biohacker/Longevity-Interessierte mit Vorwissen, (c) Ausdauersportler:innen. Gewichtung/Kern offen
 - Ton: {{…}}
 
 ### Säulen
@@ -273,7 +273,8 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 | Apify | Vergleichs-Reels in die Content-Datenbank (Token als `APIFY_TOKEN` in der Cloud-Umgebung) |
 
 ### Monetarisierung
-{{…}}
+- Masterclass bewerben (Warteliste)
+- Affiliate-Links: Carmen möchte sie; welche Shops/Produkte, ist offen (Konflikt mit „keine Bezugsquellen“ bei Peptiden – siehe Offene Punkte)
 
 ### Bewusst nicht
 - Keine Dosierungen, keine Bezugsquellen, keine Anwendungsempfehlungen
@@ -282,6 +283,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 
 ### Offene Punkte
 - Name (bewusst zurückgestellt bis Phase 4)
+- Affiliate: Peptid-Shops vs. andere Produkte (Bücher, Bluttests, Wearables) – rechtlich und für Glaubwürdigkeit klären
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
