@@ -7,8 +7,8 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 4 – Name, Handles, Domain
-Nächster Schritt: Carmen entscheidet, ob der Name jetzt kommt oder nach Phase 5/6; Verhältnis Kanalname ↔ Academy-Name klären
+Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
+Nächster Schritt: USP auswählen
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -227,7 +227,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
-- Name / Handles / Domain: {{…}}
+- Name / Handles / Domain: zurückgestellt bis nach Phase 6. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
 - USP: {{…}}
 - Claim / Bio: {{…}}
 - Intro / Kernbotschaft: {{…}}
@@ -290,7 +290,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Keine KI-generierten Ärzte oder Experten-Figuren
 
 ### Offene Punkte
-- Name (bewusst zurückgestellt bis Phase 4)
+- Name von Kanal und Academy (nach Phase 6, Kanal ≠ Academy)
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
