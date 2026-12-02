@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Phase 3, Frage 4 – Haltung zur Branche
+Nächster Schritt: Phase 3, Frage 5 – Ton
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -238,6 +238,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Themen – Rand: Hormone (Wachstumshormon, IGF-1, Insulin, GLP-1) · Longevity-Grundlagen (Mitochondrien, Telomere, Zellalterung) · was Training, Schlaf, Ernährung an denselben Signalwegen bewirken · Ausdauersport und Regeneration · Frauenthemen (Zyklus, Östrogen/Progesteron, Perimenopause/Menopause, Eisen, RED-S)
 - Themen folgen der Academy: Start mit Masterclass 01 Peptide; 02 Female Endurance Science & Psychology und 03 Longevity Science (beide in Vorbereitung) werden später eigene Kernthemen → Name und Säulen nicht nur auf Peptide zuschneiden
 - Themen – Tabu: Dosierungen und Anwendungsprotokolle · Injektionsanleitungen · Heilversprechen · Vorher-nachher-Geschichten
+- Haltung: (1) „Das Marketing ist der Forschung voraus“ – Versprechen aus Tierstudien werden verkauft, als wären sie am Menschen belegt. (2) „Weder Hype noch Panik“ – Influencer übertreiben, Ärzte winken pauschal ab; beides hilft niemandem. (3) „Erst die Basics, dann die Feinheiten“ – Peptide zielen auf Signalwege, die Training, Schlaf und Ernährung längst beeinflussen
 - Ton: {{…}}
 
 ### Säulen
