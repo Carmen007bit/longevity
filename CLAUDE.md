@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Phase 3 – Kern der Zielgruppe und Affiliate-Frage klären, dann Problem/Wunsch der Zielgruppe
+Nächster Schritt: Phase 3, Frage 2 – Problem und Wunsch der Zielgruppe
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -231,7 +231,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - USP: {{…}}
 - Claim / Bio: {{…}}
 - Intro / Kernbotschaft: {{…}}
-- Zielgruppe: drei Gruppen – (a) Neugierige ohne Vorwissen, (b) Biohacker/Longevity-Interessierte mit Vorwissen, (c) Ausdauersportler:innen. Gewichtung/Kern offen
+- Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Ton: {{…}}
 
 ### Säulen
@@ -274,16 +274,16 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)
-- Affiliate-Links: Carmen möchte sie; welche Shops/Produkte, ist offen (Konflikt mit „keine Bezugsquellen“ bei Peptiden – siehe Offene Punkte)
+- Affiliate: Longevity-Produkte (Tests, Wearables, Bücher) und Peptid-Shops. Peptid-Shops erst nach rechtlicher Prüfung (HWG/AMG, Meta-Richtlinien) – Entscheidung in Phase 15
 
 ### Bewusst nicht
-- Keine Dosierungen, keine Bezugsquellen, keine Anwendungsempfehlungen
+- Keine Dosierungen, keine Anwendungsempfehlungen
 - Kein Anti-Peptid-Bashing: einordnen statt verteufeln
 - Keine KI-generierten Ärzte oder Experten-Figuren
 
 ### Offene Punkte
 - Name (bewusst zurückgestellt bis Phase 4)
-- Affiliate: Peptid-Shops vs. andere Produkte (Bücher, Bluttests, Wearables) – rechtlich und für Glaubwürdigkeit klären
+- Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
