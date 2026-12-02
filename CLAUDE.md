@@ -1,0 +1,256 @@
+# CLAUDE.md – Markenaufbau: Longevity-Erklärkanal (Arbeitstitel, Name offen)
+
+Vorlage für den Aufbau einer Marke von null bis zur laufenden Content Engine.
+Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Platzhalter. Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest sie bei jedem Start und aktualisiert sie nach jeder Entscheidung.
+
+---
+
+## Projektstatus (Claude hält diesen Block aktuell)
+
+Aktuelle Phase: 1 – Ziele und Rahmen
+Nächster Schritt: Carmen beantwortet die Phase-1-Fragen (Gesicht/faceless, 12-Monats-Ziel, Zeit pro Woche)
+
+- [x] Phase 0 – Bestandsaufnahme (2026-12-02)
+- [ ] Phase 1 – Ziele und Rahmen
+- [ ] Phase 2 – Vorbild- und Marktanalyse
+- [ ] Phase 3 – Positionierung (Interview)
+- [ ] Phase 4 – Name, Handles, Domain
+- [ ] Phase 5 – USP, Claim, Bio, Intro
+- [ ] Phase 6 – Content-Säulen und Kanäle
+- [ ] Phase 7 – Dokumentation: Positionierung + Fahrplan
+- [ ] Phase 8 – Datenbasis: Content-Datenbank
+- [ ] Phase 9 – Skript-Generator
+- [ ] Phase 10 – Second Brain in Notion
+- [ ] Phase 11 – CI
+- [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
+- [ ] Phase 13 – Stimme: „So klingt [MARKE]“
+- [ ] Phase 14 – Wochenrhythmus: Redaktion + Auswertung
+- [ ] Phase 15 – Monetarisierung und Lead-Ziel
+
+---
+
+## Arbeitsregeln für Claude
+
+1. **Eine Phase nach der anderen.** Erst wenn eine Phase entschieden ist, die nächste beginnen. Ausnahme: Unsicheres darf nach hinten geschoben werden – als offener Punkt notieren und weitermachen.
+2. **Interview statt Fragebogen.** Höchstens 1–3 Fragen auf einmal, Optionen zur Auswahl anbieten, Carmen spricht gern (Voice) – Antworten dürfen chaotisch sein, Claude sortiert.
+3. **Analytisch, nicht aus dem Bauch.** Entscheidungen auf Daten stützen (Vorbilder, Scraper, Auswertung). Vorbilder nur als Format- und Mechanik-Vorlage, nie kopieren.
+4. **Doku clean halten.** Nur was aktuell gilt. Nichts Verworfenes, keine „erst so, dann geändert“-Sätze. Verworfenes höchstens in einer Zeile unter „Bewusst nicht“, wenn es Wiederholungen verhindert.
+5. **Kommunikation:** Wichtigsten oder unbequemen Punkt zuerst, kein Lob, keine Füllphrasen. Zentrale Aussagen mit [Certain]/[Likely]/[Guessing] markieren.
+6. **Fakten prüfen.** Zahlen, Studien, Tool-Features und Handle-Verfügbarkeit nie aus dem Gedächtnis als sicher ausgeben.
+7. **Nichts veröffentlichen ohne Carmens Freigabe.**
+8. **Marken nicht vermischen.** [MARKE] bleibt getrennt von Smarthirn und „Carmen kann KI“.
+9. Nach jeder Entscheidung: diesen Status-Block und den passenden Abschnitt unten aktualisieren.
+
+---
+
+## Phase 0 – Bestandsaufnahme
+**Ziel:** Wissen, was schon existiert, bevor etwas neu gebaut wird.
+- Was gibt es schon? Name, Domain, Accounts, Logo/CI, Texte, Freebies, Angebote, Kunden, Referenzen.
+- Welche Tools sind vorhanden und angebunden? (Notion, Metricool, Canva, Higgsfield, Descript, CapCut, ChatGPT, Apify …)
+- Was davon gilt weiter, was wird ersetzt?
+- **Wenn die Marke schon läuft (z. B. Smarthirn):** Bestehendes in die Abschnitte unten einsortieren, Lücken als offene Punkte markieren und nur dort einsteigen, wo etwas fehlt.
+
+**Ergebnis:** Liste „Vorhanden / Fehlt / Unklar“.
+
+## Phase 1 – Ziele und Rahmen
+- Was soll die Marke sein? (Personenmarke mit Gesicht / Unternehmensmarke / faceless)
+- Ziel in 12 Monaten (Follower, Leads, Umsatz, Kunden, erste Kooperation, Produkt)
+- Reihenfolge: zuerst Reichweite oder zuerst Umsatz?
+- Zeit pro Woche, Unterstützung (Editor, Team), Budget
+- Plattformen und Rolle je Plattform (z. B. Instagram/TikTok = Reichweite, LinkedIn = Vertrauen/B2B, YouTube = Shorts)
+- Was die Marke **nicht** sein soll
+
+**Ergebnis:** Abschnitt „Ziele und Rahmen“ ausgefüllt.
+
+## Phase 2 – Vorbild- und Marktanalyse
+- 3–5 Vorbilder bzw. Wettbewerber von Carmen nennen lassen, weitere recherchieren.
+- Je Vorbild: Positionierung, Formate, Hooks, CTAs, Monetarisierung, was funktioniert, was nicht passt.
+- Lücke im Markt: Was macht niemand oder niemand gut?
+
+**Ergebnis:** Analyse-Teil des Dokuments „Positionierung und Analyse“.
+
+## Phase 3 – Positionierung (Interview)
+Reihenfolge der Fragen:
+1. Zielgruppe (wer genau, Kern und „willkommen“, Wissensstand, Branche/Situation)
+2. Problem und Wunsch der Zielgruppe – was wollen und brauchen sie wirklich?
+3. Themen (Kernthemen, Randthemen, Tabu-Themen)
+4. Haltung / Meinung zur Branche (womit ist Carmen nicht einverstanden?)
+5. Ton (unterhaltend, fachlich, kontrovers, persönlich – mit Beispielen, was das konkret heißt)
+6. Lieblingsformate
+
+**Ergebnis:** Positionierungs-Teil des Dokuments „Positionierung und Analyse“.
+
+## Phase 4 – Name, Handles, Domain
+- Kriterien festlegen: verständlich, gesprochen eindeutig, passt zu Carmen bzw. zur Marke, keine Verwechslungsgefahr.
+- Namensrunden mit je 5–10 Vorschlägen. Bei jedem Favoriten prüfen: Instagram, TikTok, YouTube, LinkedIn, Domain, ähnliche bestehende Accounts.
+- Handles sofort sichern lassen.
+
+**Ergebnis:** Name, Handles, Domain – Status „gesichert / offen“.
+
+## Phase 5 – USP, Claim, Bio, Intro
+- **USP:** Was ist anders als bei allen anderen? (Bei „Carmen kann KI“: ein Klischee umgedreht.)
+- **Claim / Bio:** sagt, was die Leute bekommen und warum sie folgen sollen. Kurz, Nutzen zuerst.
+- **Wiederkehrendes Intro** (Personenmarke) bzw. **Kernbotschaft** (Unternehmensmarke)
+- **Anzeigename**
+- Regeln für den USP (was ist erlaubt, was nie)
+
+**Ergebnis:** Abschnitt „Marke“ ausgefüllt.
+
+## Phase 6 – Content-Säulen und Kanäle
+- 3–5 Säulen mit Name, Inhalt, Rolle (Reichweite / Vertrauen / Leads / Bindung), Funnel-Stufe (TOFU/MOFU/BOFU) und Anteil in %.
+- Gewichtung je Kanal festlegen – nicht jeder Kanal bekommt denselben Mix.
+- Anpassungstermin festlegen (z. B. nach 4 Wochen anhand der Performance).
+
+**Ergebnis:** Säulen-Tabelle.
+
+## Phase 7 – Dokumentation
+- **Dokument 1: Positionierung und Analyse** (Phasen 2–6)
+- **Dokument 2: Fahrplan** – separat, mit allen Phasen und Haken; läuft immer mit, um zu sehen, was erledigt ist.
+
+## Phase 8 – Datenbasis: Content-Datenbank
+**Wenn noch keine Datenbank existiert:**
+1. In Notion eine Datenbank „[MARKE] – Content-Datenbank“ anlegen. Felder:
+   - Account · Link · Plattform · Datum · Views · Likes · Kommentare · Shares/Saves
+   - Median-Views des Accounts · **Performance-Faktor** (Views ÷ Median)
+   - Hook (Text) · Format (Talking Head / Screen-Demo / Story / Trend / Karussell) · Thema · Säule
+   - CTA / Keyword · Transkript
+   - **Passung [MARKE]** (hoch / mittel / niedrig)
+2. Top-Accounts aus Phase 2 per Scraper (z. B. Apify Instagram Reel Scraper) einlesen und regelmäßig aktualisieren.
+3. Claude bewertet Passung und Säule.
+4. **Muster ableiten:** Welche Hooks, Formate und CTAs haben die höchsten Faktoren? Was passt nicht zur Zielgruppe?
+
+**Ergebnis:** Datenbank + Abschnitt „Muster aus den Daten“ (mit Datum).
+
+## Phase 9 – Skript-Generator
+Auslöser: „Schlag mir das nächste Video/den nächsten Post vor“ (optional mit Säule, Funnel-Stufe oder Thema).
+1. Content-Datenbank lesen; bevorzugt Passung = hoch und Performance-Faktor ≥ 2; „mittel“ nur für Struktur.
+2. Säulen-Mix prüfen: Welche Säule oder Funnel-Stufe fehlte zuletzt?
+3. Genau EIN Vorschlag:
+   - Säule + Funnel-Stufe
+   - Vorbild (Account, Link, Views, Faktor) und welches Muster übernommen wird
+   - Hook (max. 12 Wörter) + 2 Alternativen
+   - First Frame inkl. Text-Overlay
+   - Format
+   - Skript-Gerüst: Hook → Intro → Problem → 2–3 Schritte/Demo → Beweis → CTA; Lücken als [CARMEN: …] statt erfinden
+   - CTA mit Keyword und Freebie
+   - Ziel-Länge
+4. Nie fremde Formulierungen 1:1 übernehmen – nur Struktur und Mechanik.
+5. Fakten als „vor Dreh prüfen“ markieren.
+
+Für LinkedIn/B2B-Marken: Format statt Reel → Post, Karussell, Bild; sonst gleiche Logik.
+
+## Phase 10 – Second Brain in Notion
+**Wenn noch kein Hub existiert:** Seite „[MARKE] – Second Brain“ anlegen mit diesen Unterseiten:
+- **Marke und Regeln** (Phasen 3–6 + CI-Kurzfassung)
+- **So klingt [MARKE]** (Stimme, Beispiele, Wörter, die passen / nie)
+- **Rollen** – je eine Seite pro Rolle (Phase 12)
+- **Anweisungen pro Tool** (z. B. Bild-/Video-KI, Schnitt)
+- Verknüpfungen: Redaktionsplan, Content-Datenbank, Fahrplan, Positionierung
+
+Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
+
+## Phase 11 – CI
+- Stilvorbilder sammeln, Prinzipien ableiten (nicht das Layout kopieren).
+- 2–3 Richtungen vorschlagen (Farben, Schrift, Hervorhebung), mit Mockups für Cover, Karussell, Einzelbild.
+- Abgrenzen: darf nicht nach einer anderen eigenen Marke aussehen.
+- Details festlegen: Farbwerte, Schriften, Untertitel-Stile, Highlight-Namen, Profilbild.
+- Vollständig in „Marke und Regeln“ ablegen.
+
+## Phase 12 – Content Engine
+**Redaktionsplan** (Notion-Datenbank), falls noch nicht vorhanden. Felder:
+- Titel · Säule · Funnel-Stufe · Kanal · Format · **Status** · Drehtermin · Veröffentlichungsdatum
+- Hook · Skript · CTA/Keyword · Freebie · Assets (Bilder, B-Roll) · Caption
+- Gesprochener Text (nach Schnitt) · Haken „Stil-Vorbild“
+- Kennzahlen: Views · Saves · Shares · Kommentare · Keyword-Kommentare · Leistung
+
+**Status-Kette:** Idee → Skript fertig → Gedreht → Im Schnitt → Freigegeben → Geplant → Veröffentlicht
+
+**Rollen** (jede liest und schreibt im Redaktionsplan):
+- Redaktion/Management – füllt und pflegt den Kalender
+- Sparring – stellt Ideen und Skripte in Frage
+- Skript – schreibt nach Carmens Input
+- Produktion und Ausspielung – Bilder, B-Roll, Schnitt, Captions, Planung im Scheduling-Tool
+- Auswertung – trägt Zahlen ein und schreibt den Wochenbericht
+- Carmen – liefert Input, dreht, gibt frei
+
+**Tools:** {{TOOL-ZUORDNUNG, z. B. Claude = Skripte/Redaktion · ChatGPT = Sparring/Bilder · Higgsfield = B-Roll · Descript/CapCut = Schnitt · Metricool = Ausspielung}}
+
+## Phase 13 – Stimme: „So klingt [MARKE]“
+- Carmen liefert eigene Texte (geschrieben und gesprochen) als Beispiele.
+- Gesprochener Text aus dem Schnitt-Tool und als „Stil-Vorbild“ markierte Beiträge (nur von Carmen) laufen hier ein.
+- Daraus: Satzlänge, Lieblingswörter, typische Wendungen, No-Gos.
+
+## Phase 14 – Wochenrhythmus
+- **Sonntagabend – Auswertung:** Kennzahlen eintragen; Leistung = Views ÷ Median der letzten 10 eigenen Beiträge; Kurzbericht mit einer Wochenpriorität.
+- **Montag – Redaktion:** Kalender für die nächsten 3 Wochen füllen (Säulen-Mix, Trends, Auswertung), Carmen berichten.
+- **Alle 4 Wochen:** Säulen-Anteile und Muster aus den Daten anhand der Performance überprüfen.
+
+## Phase 15 – Monetarisierung und Lead-Ziel
+- Phasen festlegen (z. B. 1. Reichweite/Vertrauen → 2. Affiliate, Kooperationen, UGC → 3. eigene Produkte, Workshops, Beratung)
+- **Lead-Ziel für CTAs:** Wohin führt das Keyword? (Freebie, Newsletter, Erstgespräch, Produkt)
+- Freebies: vorhandene sichten, anpassen oder neu bauen
+
+---
+
+## Ergebnisse (wird Phase für Phase gefüllt)
+
+### Bestandsaufnahme (Phase 0, Stand 2026-12-02)
+**Vorhanden**
+- Notion-Hub „Longevity Academy – Second Brain“ mit Fahrplan-Checkliste und leerer Marken-Kurzfassung
+- Notion „Science & Longevity Academy“ (private Lernbibliothek): 01 Peptide Science Masterclass (10 Module), 02 Female Endurance Science & Psychology, 03 Longevity Science, 04 Research Lab, 05 Zentrale Wissensdatenbanken
+- Masterclass-Einführung mit fertigem Erklär-Rohmaterial: „Warum Peptide 2026 so gehypt werden“ (Ozempic-Effekt, Longevity-Boom, Biohacking, Social-Media-Mechanik), Evidenzstufen, Regulierung
+- Leeres Repo `longevity` (diese Datei)
+- Angebundene Tools: Notion, Metricool, Canva, Higgsfield, HyperFrames, Google Drive
+
+**Fehlt**
+- Name, Handles, Domain, CI, Bio
+- Positionierung, Zielgruppe, Säulen
+- Content-Datenbank, Redaktionsplan, Vorbildanalyse
+- Freebie / Lead-Ziel
+
+**Unklar**
+- Wird die private Bibliothek zur öffentlichen Content-Quelle? Texte sind teils Chat-Exporte („deine Screenshots“, „Da du Marathonläuferin bist“) und Quellenprüfung ist laut Notion offen → nicht 1:1 veröffentlichbar
+- Wird die Masterclass später verkauft (Monetarisierung) oder bleibt sie intern?
+- Rechtlicher Rahmen für Gesundheits-/Peptid-Content (HWG, Instagram-Richtlinien) – vor dem ersten Post prüfen
+
+### Ziele und Rahmen
+- Plattform: Instagram (Erklär-Account)
+- Thema: Longevity, Hormone, Peptide – Einstieg über Peptide: was sie im Körper machen und warum sie gerade ein Hype sind
+- Rolle: aufklären, nicht verkaufen oder zur Anwendung raten
+- {{offen: Gesicht/faceless, 12-Monats-Ziel, Reichweite vs. Umsatz, Zeit/Woche, Budget, was die Marke nicht sein soll}}
+
+### Marke
+- Name / Handles / Domain: {{…}}
+- USP: {{…}}
+- Claim / Bio: {{…}}
+- Intro / Kernbotschaft: {{…}}
+- Zielgruppe: {{…}}
+- Ton: {{…}}
+
+### Säulen
+| Säule | Inhalt | Rolle | Funnel | Anteil |
+| --- | --- | --- | --- | --- |
+| {{…}} | | | | |
+
+### Kanäle
+{{Kanal → Rolle → Formate → Gewichtung}}
+
+### CI
+{{…}}
+
+### Muster aus den Daten (Stand {{DATUM}})
+{{…}}
+
+### Workflow und Tools
+{{…}}
+
+### Monetarisierung
+{{…}}
+
+### Bewusst nicht
+{{Was die Marke ausdrücklich nicht macht – nur, wenn es Wiederholungen verhindert}}
+
+### Offene Punkte
+- Name (bewusst zurückgestellt bis Phase 4)
+- Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
+- Verhältnis Bibliothek ↔ öffentlicher Kanal
