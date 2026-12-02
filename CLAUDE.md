@@ -7,12 +7,12 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 2 – Vorbild- und Marktanalyse
-Nächster Schritt: Carmen wählt aus der Kandidatenliste (`analyse/vorbilder.md`); danach Scraping und Detailanalyse
+Aktuelle Phase: 3 – Positionierung (Interview)
+Nächster Schritt: Interview Phase 3, Frage 1 – Zielgruppe
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
-- [ ] Phase 2 – Vorbild- und Marktanalyse
+- [x] Phase 2 – Vorbild- und Marktanalyse (2026-12-02, Details: `analyse/vorbilder.md`)
 - [ ] Phase 3 – Positionierung (Interview)
 - [ ] Phase 4 – Name, Handles, Domain
 - [ ] Phase 5 – USP, Claim, Bio, Intro
@@ -245,8 +245,13 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 ### CI
 {{…}}
 
-### Muster aus den Daten (Stand {{DATUM}})
-{{…}}
+### Muster aus den Daten (Stand 2026-12-02, Vorbildanalyse – noch keine eigenen Daten)
+- Bewertungs-/Noten-Serien sind das stärkste wiederholbare Format im deutschen Gesundheitsmarkt (Trissler, Faktor bis 9)
+- News-Einordnung zu Peptid-Regulierung bringt die größten Ausreißer (sciencemomscicomm, Faktor 12,9)
+- Nuance-Hook „komplizierter als X = schlecht“ funktioniert faceless (Kurzgesagt, Faktor 3,4)
+- Kommentarfragen als Folgereel („Ihr habt gefragt …“) – Community ohne Fragerunden
+- Masse ohne Format trägt nicht (Niddam: 29 Reels/Woche, Median 122)
+- Länge der starken Fach-Accounts: 60–85 s
 
 ### Workflow und Tools
 Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
@@ -265,7 +270,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 | Descript | Schnitt, Voiceover, Reel-Entwürfe |
 | Metricool | Entwürfe, Ausspielung nur auf ausdrücklichen Auftrag – eigene Marke anlegen |
 | Google Drive | Bildordner für Metricool |
-| Apify | Vergleichs-Reels in die Content-Datenbank |
+| Apify | Vergleichs-Reels in die Content-Datenbank (Token als `APIFY_TOKEN` in der Cloud-Umgebung) |
 
 ### Monetarisierung
 {{…}}
