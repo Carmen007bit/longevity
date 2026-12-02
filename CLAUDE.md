@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 2 – Vorbild- und Marktanalyse
-Nächster Schritt: Carmen nennt 3–5 Vorbilder; Claude recherchiert weitere und analysiert
+Nächster Schritt: Carmen wählt aus der Kandidatenliste (`analyse/vorbilder.md`); danach Scraping und Detailanalyse
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -223,6 +223,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Ziel in 6 Monaten: 5.000 Follower auf Instagram + Warteliste für die Masterclass
 - Stimme im Reel: KI-Stimme, dazu Text-Overlays und Musik
 - Zeit: 5 Stunden pro Monat (Carmen) → Produktion muss weitgehend von Claude und den Tools kommen; Carmens Zeit geht in Freigabe und Input
+- Community: ja – Kommentare und DMs aktiv fördern (z. B. Comment-to-DM-Keywords); keine Fragerunden/Lives
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
@@ -278,6 +279,6 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Name (bewusst zurückgestellt bis Phase 4)
 - Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
-- Community-Building: Ziel oder bewusst nicht? (Antwort von Carmen unklar)
+- DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
 - KI-Stimme: Kennzeichnungspflicht auf Instagram / nach EU-Recht prüfen
 - Machbarkeit 5.000 Follower in 6 Monaten bei 5 h/Monat: Posting-Frequenz in Phase 6 festlegen
