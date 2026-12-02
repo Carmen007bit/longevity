@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 3 – Positionierung (Interview)
-Nächster Schritt: Phase 3, Frage 2 – Problem und Wunsch der Zielgruppe
+Nächster Schritt: Phase 3, Frage 3 – Themen (Kern, Rand, Tabu)
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -232,6 +232,8 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Claim / Bio: {{…}}
 - Intro / Kernbotschaft: {{…}}
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
+- Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
+- Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
 - Ton: {{…}}
 
 ### Säulen
