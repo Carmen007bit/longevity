@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Claim-Runde 2 (Reim/Insider/Augenzwinkern) – Carmen reagiert
+Nächster Schritt: zweite Bio-Zeile wählen, dann Kernbotschaft
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -233,7 +233,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
-- Claim / Bio: in Arbeit, wird zusammen mit dem Namen final. Gesetzt: „Was ist Wissenschaft, was ist Marketing?“ und „Verstehen statt nur nachmachen“. Richtung: Neugier auf den eigenen Körper – „Was passiert eigentlich in dir, wenn …?“. Muss im Kopf bleiben (gern Reim, Alliteration, Augenzwinkern), sympathisch und mitnehmend – und darf Kenner nicht unterfordern (Insider-Sprache erlaubt). Keine Anfänger-Floskeln, nicht trocken. Nicht in die Bio: „Peptide“, „Hype“, Auto-/Maschinen-Vergleiche
+- Claim / Bio: wird zusammen mit dem Namen final. **Erste Zeile gesetzt: „Nicht jeder Stack ist ein Hack 🧬“.** Weitere Bausteine: „Was ist Wissenschaft, was ist Marketing?“, „Verstehen statt nur nachmachen“. Kriterien: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht – aber nur Wörter, die auch Einsteiger verstehen (kein „Rezeptor“ o. ä. Fachwort). Peptide dürfen vorkommen, die Bio soll aber auch Longevity abdecken. Nicht: „Hype“, Auto-/Maschinen-Vergleiche
 - Intro / Kernbotschaft: {{…}}
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
