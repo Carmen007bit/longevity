@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 1 – Ziele und Rahmen
-Nächster Schritt: Carmen beantwortet die Phase-1-Fragen (Gesicht/faceless, 12-Monats-Ziel, Zeit pro Woche)
+Nächster Schritt: Phase 1 abschließen (12-Monats-Ziel, Zeit/Woche, Stimme im Reel), dann Phase 2 – Vorbilder
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [ ] Phase 1 – Ziele und Rahmen
@@ -173,7 +173,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Auswertung – trägt Zahlen ein und schreibt den Wochenbericht
 - Carmen – liefert Input, dreht, gibt frei
 
-**Tools:** {{TOOL-ZUORDNUNG, z. B. Claude = Skripte/Redaktion · ChatGPT = Sparring/Bilder · Higgsfield = B-Roll · Descript/CapCut = Schnitt · Metricool = Ausspielung}}
+**Tools:** siehe „Workflow und Tools“ unten.
 
 ## Phase 13 – Stimme: „So klingt [MARKE]“
 - Carmen liefert eigene Texte (geschrieben und gesprochen) als Beispiele.
@@ -217,7 +217,10 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Plattform: Instagram (Erklär-Account)
 - Thema: Longevity, Hormone, Peptide – Einstieg über Peptide: was sie im Körper machen und warum sie gerade ein Hype sind
 - Rolle: aufklären, nicht verkaufen oder zur Anwendung raten
-- {{offen: Gesicht/faceless, 12-Monats-Ziel, Reichweite vs. Umsatz, Zeit/Woche, Budget, was die Marke nicht sein soll}}
+- Markentyp: faceless (kein Gesicht vor der Kamera)
+- Reihenfolge: zuerst Reichweite, Monetarisierung später (Phase 15)
+- Workflow: wie bei „Carmen kann KI“ (siehe „Workflow und Tools“)
+- {{offen: konkretes 12-Monats-Ziel, Zeit/Woche, Stimme im Reel (eigene / KI / nur Text), was die Marke nicht sein soll}}
 
 ### Marke
 - Name / Handles / Domain: {{…}}
@@ -242,7 +245,23 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 {{…}}
 
 ### Workflow und Tools
-{{…}}
+Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
+- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“, Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
+- **Standard:** Alles in Descript und Metricool nur als Entwurf; nie automatisch einplanen oder veröffentlichen.
+- **Rollen:** Redaktion, Sparring, Skript, Produktion und Ausspielung, Auswertung (sonntagabends), ChatGPT-Rolle – je eine Notion-Seite.
+- **Fachquelle:** Science & Longevity Academy (Masterclass, Research Lab). Jede Aussage vor Veröffentlichung gegen Primärquelle prüfen.
+- **Repo `longevity`:** Karussell-Code, Folien, Recherche-Werkzeuge, diese CLAUDE.md.
+
+| Werkzeug | Zweck |
+| --- | --- |
+| Notion | Redaktionsplan, Content-Datenbank, Doku |
+| HyperFrames | animierte Erklär-Grafiken, Karussells, Overlays (Hauptwerkzeug, da faceless) |
+| Higgsfield | B-Roll (Zellen, Moleküle, Labor, Sport) |
+| ChatGPT | statische Bilder und Sparring, arbeitet über Notion |
+| Descript | Schnitt, Voiceover, Reel-Entwürfe |
+| Metricool | Entwürfe, Ausspielung nur auf ausdrücklichen Auftrag – eigene Marke anlegen |
+| Google Drive | Bildordner für Metricool |
+| Apify | Vergleichs-Reels in die Content-Datenbank |
 
 ### Monetarisierung
 {{…}}
