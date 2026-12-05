@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 4 – Name, Handles, Domain (nachgeholt)
-Nächster Schritt: Namensrunde 1 – Carmen reagiert, dann Handle-Check der Favoriten
+Nächster Schritt: Carmen wählt zwischen Laborlatein und Zellpost; danach Handles und Domain sofort sichern
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -227,7 +227,14 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
-- Name / Handles / Domain: zurückgestellt bis nach Phase 6. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
+- Namens-Favoriten (Check 2026-12-05; Instagram via Apify, Domains via RDAP, YouTube via URL):
+  | Name | Instagram | YouTube | .de | .com | Ähnliche |
+  | --- | --- | --- | --- | --- | --- |
+  | Laborlatein | @laborlatein frei | frei | frei | frei | keine gefunden |
+  | Zellpost | @zellpost belegt (inaktiv, 0 Posts); @diezellpost, @zellpost_ frei | frei | frei | frei | keine gefunden |
+  | Zellgeflüster | @zellgefluester belegt (Craniosacral-Therapie) | frei | frei | belegt | Podcast „LaborGeflüster“ |
+  | Botenstoff | @botenstoff frei | belegt | belegt | belegt | – |
+- Name / Handles / Domain: Entscheidung offen. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
 - USP (Leitsatz): Wir erklären die Wissenschaft hinter Peptiden und Longevity so spannend, dass man zuhört, und so ehrlich, dass man selbst entscheiden kann. Jedes Thema bekommt eine klare Einordnung: Was ist am Menschen belegt, was nur im Tierversuch, was ist Marketing?
   - Kern: „Verstehen statt nachmachen“ – jedes Reel erklärt einen Mechanismus, nicht nur ein Ergebnis
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
