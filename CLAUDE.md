@@ -1,21 +1,21 @@
-# CLAUDE.md – Markenaufbau: Longevity-Erklärkanal (Arbeitstitel, Name offen)
+# CLAUDE.md – Markenaufbau: Zellpost (Longevity-Erklärkanal)
 
 Vorlage für den Aufbau einer Marke von null bis zur laufenden Content Engine.
-Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Platzhalter. Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest sie bei jedem Start und aktualisiert sie nach jeder Entscheidung.
+Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest sie bei jedem Start und aktualisiert sie nach jeder Entscheidung.
 
 ---
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 4 – Name, Handles, Domain (nachgeholt)
-Nächster Schritt: Carmen wählt aus Runde 1 + 2; danach Handles und Domain sofort sichern
+Aktuelle Phase: 7 – Dokumentation: Positionierung + Fahrplan
+Nächster Schritt: Carmen sichert @diezellpost (Instagram, YouTube) und zellpost.de; Claude erstellt die Dokumente „Positionierung und Analyse“ und „Fahrplan“
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
 - [x] Phase 2 – Vorbild- und Marktanalyse (2026-12-02, Details: `analyse/vorbilder.md`)
 - [x] Phase 3 – Positionierung (Interview) (2026-12-02)
-- [ ] Phase 4 – Name, Handles, Domain
-- [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05; Claim-Zeile und Anzeigename geparkt bis Phase 4)
+- [x] Phase 4 – Name, Handles, Domain (2026-12-05; Sicherung offen)
+- [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05)
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
 - [ ] Phase 7 – Dokumentation: Positionierung + Fahrplan
 - [ ] Phase 8 – Datenbasis: Content-Datenbank
@@ -23,7 +23,7 @@ Nächster Schritt: Carmen wählt aus Runde 1 + 2; danach Handles und Domain sofo
 - [ ] Phase 10 – Second Brain in Notion
 - [ ] Phase 11 – CI
 - [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
-- [ ] Phase 13 – Stimme: „So klingt [MARKE]“
+- [ ] Phase 13 – Stimme: „So klingt Zellpost“
 - [ ] Phase 14 – Wochenrhythmus: Redaktion + Auswertung
 - [ ] Phase 15 – Monetarisierung und Lead-Ziel
 
@@ -38,7 +38,7 @@ Nächster Schritt: Carmen wählt aus Runde 1 + 2; danach Handles und Domain sofo
 5. **Kommunikation:** Wichtigsten oder unbequemen Punkt zuerst, kein Lob, keine Füllphrasen. Zentrale Aussagen mit [Certain]/[Likely]/[Guessing] markieren.
 6. **Fakten prüfen.** Zahlen, Studien, Tool-Features und Handle-Verfügbarkeit nie aus dem Gedächtnis als sicher ausgeben.
 7. **Nichts veröffentlichen ohne Carmens Freigabe.**
-8. **Marken nicht vermischen.** [MARKE] bleibt getrennt von Smarthirn und „Carmen kann KI“.
+8. **Marken nicht vermischen.** Zellpost bleibt getrennt von Smarthirn und „Carmen kann KI“.
 9. Nach jeder Entscheidung: diesen Status-Block und den passenden Abschnitt unten aktualisieren.
 
 ---
@@ -109,12 +109,12 @@ Reihenfolge der Fragen:
 
 ## Phase 8 – Datenbasis: Content-Datenbank
 **Wenn noch keine Datenbank existiert:**
-1. In Notion eine Datenbank „[MARKE] – Content-Datenbank“ anlegen. Felder:
+1. In Notion eine Datenbank „Zellpost – Content-Datenbank“ anlegen. Felder:
    - Account · Link · Plattform · Datum · Views · Likes · Kommentare · Shares/Saves
    - Median-Views des Accounts · **Performance-Faktor** (Views ÷ Median)
    - Hook (Text) · Format (Talking Head / Screen-Demo / Story / Trend / Karussell) · Thema · Säule
    - CTA / Keyword · Transkript
-   - **Passung [MARKE]** (hoch / mittel / niedrig)
+   - **Passung Zellpost** (hoch / mittel / niedrig)
 2. Top-Accounts aus Phase 2 per Scraper (z. B. Apify Instagram Reel Scraper) einlesen und regelmäßig aktualisieren.
 3. Claude bewertet Passung und Säule.
 4. **Muster ableiten:** Welche Hooks, Formate und CTAs haben die höchsten Faktoren? Was passt nicht zur Zielgruppe?
@@ -140,9 +140,9 @@ Auslöser: „Schlag mir das nächste Video/den nächsten Post vor“ (optional 
 Für LinkedIn/B2B-Marken: Format statt Reel → Post, Karussell, Bild; sonst gleiche Logik.
 
 ## Phase 10 – Second Brain in Notion
-**Wenn noch kein Hub existiert:** Seite „[MARKE] – Second Brain“ anlegen mit diesen Unterseiten:
+**Wenn noch kein Hub existiert:** Seite „Zellpost – Second Brain“ anlegen mit diesen Unterseiten:
 - **Marke und Regeln** (Phasen 3–6 + CI-Kurzfassung)
-- **So klingt [MARKE]** (Stimme, Beispiele, Wörter, die passen / nie)
+- **So klingt Zellpost** (Stimme, Beispiele, Wörter, die passen / nie)
 - **Rollen** – je eine Seite pro Rolle (Phase 12)
 - **Anweisungen pro Tool** (z. B. Bild-/Video-KI, Schnitt)
 - Verknüpfungen: Redaktionsplan, Content-Datenbank, Fahrplan, Positionierung
@@ -175,7 +175,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 
 **Tools:** siehe „Workflow und Tools“ unten.
 
-## Phase 13 – Stimme: „So klingt [MARKE]“
+## Phase 13 – Stimme: „So klingt Zellpost“
 - Carmen liefert eigene Texte (geschrieben und gesprochen) als Beispiele.
 - Gesprochener Text aus dem Schnitt-Tool und als „Stil-Vorbild“ markierte Beiträge (nur von Carmen) laufen hier ein.
 - Daraus: Satzlänge, Lieblingswörter, typische Wendungen, No-Gos.
@@ -227,34 +227,28 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
-- Namens-Favoriten (Check 2026-12-05; Instagram via Apify, Domains via RDAP, YouTube via URL):
-  | Name | Instagram | YouTube | .de | .com | Ähnliche |
-  | --- | --- | --- | --- | --- | --- |
-  | Laborlatein | @laborlatein frei | frei | frei | frei | keine gefunden |
-  | Zellpost | @zellpost belegt (inaktiv, 0 Posts); @diezellpost, @zellpost_ frei | frei | frei | frei | keine gefunden |
-  | Zellgeflüster | @zellgefluester belegt (Craniosacral-Therapie) | frei | frei | belegt | Podcast „LaborGeflüster“ |
-  | Botenstoff | @botenstoff frei | belegt | belegt | belegt | – |
-  | Zellklatsch | frei | frei | frei | frei | – |
-  | Laborfunk | frei | frei | frei | frei | – |
-  | Laborbote | frei | frei | frei | frei | – |
-  | Zelldeutsch | frei | frei | frei | frei | – |
-  | Molekülklatsch / Molekülpost | frei (als „molekuel…“) | frei | frei | frei | Umlaut im Handle |
-  | Körperlatein | frei (als „koerperlatein“) | frei | frei | frei | Umlaut im Handle |
-  | Zellgeheimnis | frei | belegt | frei | frei | – |
-  | Botenpost | frei | frei | belegt | belegt | – |
-  | Zellfunk | belegt – fast gleiches Konzept („Was dein Körper wirklich macht“) | belegt | frei | frei | direkter Konkurrent, ausschließen |
-- Name / Handles / Domain: Entscheidung offen. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
+- **Name: Zellpost** (entschieden 2026-12-05). Kanal ≠ Academy; Academy-Name offen
+- Handles und Domain (Check 2026-12-05: Instagram via Apify, YouTube via URL, Domains via RDAP – alle frei):
+  | Was | Handle / Adresse | Status |
+  | --- | --- | --- |
+  | Instagram | @diezellpost (@zellpost belegt, inaktiv) | offen – sichern |
+  | YouTube | @diezellpost (einheitlich mit Instagram) | offen – sichern |
+  | Domain | zellpost.de (Hauptdomain) | offen – sichern |
+  | Domain | diezellpost.de (Weiterleitung, passt zum Handle) | offen – optional |
+  | TikTok | @diezellpost vorsorglich reservieren | offen – optional |
 - USP (Leitsatz): Wir erklären die Wissenschaft hinter Peptiden und Longevity so spannend, dass man zuhört, und so ehrlich, dass man selbst entscheiden kann. Jedes Thema bekommt eine klare Einordnung: Was ist am Menschen belegt, was nur im Tierversuch, was ist Marketing?
   - Kern: „Verstehen statt nachmachen“ – jedes Reel erklärt einen Mechanismus, nicht nur ein Ergebnis
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
-- Bio (Entwurf; final mit Name und Warteliste-Link):
-  > [Claim-Zeile geparkt bis zum Namen – Favoriten: „Biologie statt Bullshit“, „(Mehr) Wissen statt Bullshit“, „Deine Zellen, deine Entscheidung“]
+- Claim: „Deine Zellen, deine Entscheidung.“
+- Bio (Warteliste-Link folgt in Phase 15):
+  > Deine Zellen, deine Entscheidung.
   > Peptide, Longevity & dein Körper: was wirklich in dir wirkt und was nur gut klingt.
+  > [Link Warteliste]
 - Bio-Regeln: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht, aber keine Fachwörter (z. B. „Rezeptor“). Nicht: „Hype“, Auto-/Maschinen-Vergleiche, „Klüger altern“ (altbacken), Slogans mit „wirkt“ (vergeben)
 - Kernbotschaft (Entwurf): „Erst verstehen, was in dir passiert. Dann entscheiden.“
-- Anzeigename: mit dem Namen (Phase 4)
+- Anzeigename (Instagram, durchsuchbar): „Zellpost | Peptide & Longevity“
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
 - Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
@@ -327,7 +321,8 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 - Keine Produkt-, Marken- oder Shopnamen bei nicht zugelassenen Peptiden, keine Wirkversprechen
 
 ### Offene Punkte
-- Name von Kanal und Academy (nach Phase 6, Kanal ≠ Academy)
+- Academy-Name (Kanal heißt Zellpost)
+- Handles und Domain sichern (Carmen, sofort)
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtsrahmen (Recherche 2026-12-05, keine Rechtsberatung): § 3a HWG verbietet Werbung für zulassungspflichtige, nicht zugelassene Arzneimittel; Influencer-Reels können Werbung sein (OLG Köln, 6 U 118/24). Neutrale Einordnung ohne Produkt-/Shopbezug ist vermutlich keine Werbung – Grenze vor dem ersten Post mit einer Fachanwältin klären, besonders sobald Masterclass oder Affiliate im selben Kanal laufen
 - KI-Stimme: Art. 50 AI Act gilt seit 2. August 2026, synthetische Stimmen sind laut mehreren Ratgebern erfasst → bis zur Prüfung des Verordnungstexts jedes Reel mit KI-Stimme kennzeichnen (Meta-Label „KI-Info“ + Hinweis in der Caption)
