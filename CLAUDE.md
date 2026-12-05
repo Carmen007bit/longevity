@@ -304,6 +304,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtsrahmen (Recherche 2026-12-05, keine Rechtsberatung): § 3a HWG verbietet Werbung für zulassungspflichtige, nicht zugelassene Arzneimittel; Influencer-Reels können Werbung sein (OLG Köln, 6 U 118/24). Neutrale Einordnung ohne Produkt-/Shopbezug ist vermutlich keine Werbung – Grenze vor dem ersten Post mit einer Fachanwältin klären, besonders sobald Masterclass oder Affiliate im selben Kanal laufen
 - KI-Stimme: Art. 50 AI Act gilt seit 2. August 2026, synthetische Stimmen sind laut mehreren Ratgebern erfasst → bis zur Prüfung des Verordnungstexts jedes Reel mit KI-Stimme kennzeichnen (Meta-Label „KI-Info“ + Hinweis in der Caption)
+- Plattform-Risiken (Recherche 2026-12-05): TikTok sperrt seit Oktober 2026 Suchen nach einzelnen Peptid-Namen (BPC-157, Retatrutide, Semaglutide; laut The Verge), verbietet Vermarktung/Zugang zu regulierten Substanzen; ob reine Aufklärung betroffen ist, unklar. YouTube: keine peptid-spezifischen Sperren gefunden, allgemeine Medical-Misinformation-Regeln gelten. Instagram: nur ein Einzelbericht über Drosselung
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
