@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 4 – Name, Handles, Domain (nachgeholt)
-Nächster Schritt: Carmen wählt zwischen Laborlatein und Zellpost; danach Handles und Domain sofort sichern
+Nächster Schritt: Carmen wählt aus Runde 1 + 2; danach Handles und Domain sofort sichern
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -234,6 +234,15 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   | Zellpost | @zellpost belegt (inaktiv, 0 Posts); @diezellpost, @zellpost_ frei | frei | frei | frei | keine gefunden |
   | Zellgeflüster | @zellgefluester belegt (Craniosacral-Therapie) | frei | frei | belegt | Podcast „LaborGeflüster“ |
   | Botenstoff | @botenstoff frei | belegt | belegt | belegt | – |
+  | Zellklatsch | frei | frei | frei | frei | – |
+  | Laborfunk | frei | frei | frei | frei | – |
+  | Laborbote | frei | frei | frei | frei | – |
+  | Zelldeutsch | frei | frei | frei | frei | – |
+  | Molekülklatsch / Molekülpost | frei (als „molekuel…“) | frei | frei | frei | Umlaut im Handle |
+  | Körperlatein | frei (als „koerperlatein“) | frei | frei | frei | Umlaut im Handle |
+  | Zellgeheimnis | frei | belegt | frei | frei | – |
+  | Botenpost | frei | frei | belegt | belegt | – |
+  | Zellfunk | belegt – fast gleiches Konzept („Was dein Körper wirklich macht“) | belegt | frei | frei | direkter Konkurrent, ausschließen |
 - Name / Handles / Domain: Entscheidung offen. Kanal bekommt einen eigenen, eingängigen Namen; die Academy ist das Produkt dahinter. Academy-Name ebenfalls offen. Name darf nicht nur auf Peptide zugeschnitten sein
 - USP (Leitsatz): Wir erklären die Wissenschaft hinter Peptiden und Longevity so spannend, dass man zuhört, und so ehrlich, dass man selbst entscheiden kann. Jedes Thema bekommt eine klare Einordnung: Was ist am Menschen belegt, was nur im Tierversuch, was ist Marketing?
   - Kern: „Verstehen statt nachmachen“ – jedes Reel erklärt einen Mechanismus, nicht nur ein Ergebnis
