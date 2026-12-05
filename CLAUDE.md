@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 6 – Content-Säulen und Kanäle (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Rechtsrahmen kurz prüfen, dann Säulen-Vorschlag
+Nächster Schritt: Carmen entscheidet über Säulen-Vorschlag und Posting-Takt
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -297,13 +297,14 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Keine Dosierungen, keine Anwendungsempfehlungen
 - Kein Anti-Peptid-Bashing: einordnen statt verteufeln
 - Keine KI-generierten Ärzte oder Experten-Figuren
+- Keine Produkt-, Marken- oder Shopnamen bei nicht zugelassenen Peptiden, keine Wirkversprechen
 
 ### Offene Punkte
 - Name von Kanal und Academy (nach Phase 6, Kanal ≠ Academy)
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
-- Rechtlicher Rahmen: Was darf ein Erklär-Account zu nicht zugelassenen Peptiden sagen? (vor Phase 6 klären)
+- Rechtsrahmen (Recherche 2026-12-05, keine Rechtsberatung): § 3a HWG verbietet Werbung für zulassungspflichtige, nicht zugelassene Arzneimittel; Influencer-Reels können Werbung sein (OLG Köln, 6 U 118/24). Neutrale Einordnung ohne Produkt-/Shopbezug ist vermutlich keine Werbung – Grenze vor dem ersten Post mit einer Fachanwältin klären, besonders sobald Masterclass oder Affiliate im selben Kanal laufen
+- KI-Stimme: Art. 50 AI Act gilt seit 2. August 2026, synthetische Stimmen sind laut mehreren Ratgebern erfasst → bis zur Prüfung des Verordnungstexts jedes Reel mit KI-Stimme kennzeichnen (Meta-Label „KI-Info“ + Hinweis in der Caption)
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
-- KI-Stimme: Kennzeichnungspflicht auf Instagram / nach EU-Recht prüfen
 - Machbarkeit 5.000 Follower in 6 Monaten bei 5 h/Monat: Posting-Frequenz in Phase 6 festlegen
