@@ -7,8 +7,8 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 6 – Content-Säulen und Kanäle (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Carmen entscheidet über Säulen-Vorschlag und Posting-Takt
+Aktuelle Phase: 4 – Name, Handles, Domain (nachgeholt)
+Nächster Schritt: Namensrunde 1 – Carmen reagiert, dann Handle-Check der Favoriten
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -16,7 +16,7 @@ Nächster Schritt: Carmen entscheidet über Säulen-Vorschlag und Posting-Takt
 - [x] Phase 3 – Positionierung (Interview) (2026-12-02)
 - [ ] Phase 4 – Name, Handles, Domain
 - [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05; Claim-Zeile und Anzeigename geparkt bis Phase 4)
-- [ ] Phase 6 – Content-Säulen und Kanäle
+- [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
 - [ ] Phase 7 – Dokumentation: Positionierung + Fahrplan
 - [ ] Phase 8 – Datenbasis: Content-Datenbank
 - [ ] Phase 9 – Skript-Generator
@@ -252,12 +252,23 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Lieblingsformate: (1) Peptid-Check – Serie mit festem Bewertungsraster und Evidenz-Note (Zelle/Tier/Mensch) (2) Hype-Story – wie wurde X zum Hype, von Entdeckung bis Studienlage (3) News-Einordnung in 60 s (4) „Ihr habt gefragt“ – Kommentarfragen als Folgereel (5) Karussell als Spickzettel zum Speichern
 
 ### Säulen
-| Säule | Inhalt | Rolle | Funnel | Anteil |
-| --- | --- | --- | --- | --- |
-| {{…}} | | | | |
+Arbeitstitel; finale Namen mit der CI. Anpassung nach 4 Wochen anhand der eigenen Zahlen.
+
+| Säule | Inhalt | Formate | Rolle | Funnel | Anteil |
+| --- | --- | --- | --- | --- | --- |
+| 1. Der Check | Ein Peptid oder Trend bekommt eine Evidenz-Note: Was wird versprochen, was ist belegt? | Peptid-Check, Karussell-Spickzettel | Vertrauen | MOFU | 30 % |
+| 2. Frisch aus der Forschung | Neue Studien, Zulassungen, Regulierung, aktuelle Ereignisse | News in 60 s, Karussell „Studie der Woche“ | Reichweite + Vertrauen | TOFU/MOFU | 25 % |
+| 3. Warum alle darüber reden | Hype-Storys: wie aus einem Molekül ein Trend wurde | Hype-Story | Reichweite | TOFU | 15 % |
+| 4. Was in dir passiert | Körper-Grundlagen: Mitochondrien, Hormone, Zellalterung, Frauenthemen, Sport/Schlaf | Erklär-Reel, Karussell | Reichweite + Bindung | TOFU/MOFU | 20 % |
+| 5. Ihr habt gefragt | Kommentarfragen als Folgereel; später Masterclass-Einblicke und Warteliste | Folge-Reel, Story | Bindung + Leads | BOFU | 10 % |
+
+News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h frei, sonst entfällt das News-Reel.
 
 ### Kanäle
-{{Kanal → Rolle → Formate → Gewichtung}}
+- Takt: 4 Beiträge pro Woche (3 Reels + 1 Karussell), bei wichtigen Nachrichten optional ein Extra-Reel
+- Instagram → Hauptkanal, Reichweite + Community → Reels, Karussells, Stories → alle Säulen
+- YouTube Shorts → zusätzliche Reichweite → dieselben Reels, kein Mehraufwand außer Upload → Säulen 1–4
+- TikTok → vorerst nicht (Peptid-Suchsperre seit Oktober 2026); nach 2–3 Monaten neu prüfen
 
 ### CI
 {{…}}
@@ -308,4 +319,4 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
 - DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
-- Machbarkeit 5.000 Follower in 6 Monaten bei 5 h/Monat: Posting-Frequenz in Phase 6 festlegen
+- Zeitbudget: 4 Beiträge/Woche ≈ 17/Monat; bei ca. 20 min Freigabe je Beitrag ≈ 5–6 h/Monat – leicht über dem Budget; nach 4 Wochen messen
