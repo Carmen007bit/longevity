@@ -8,7 +8,7 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Kernbotschaft und fester Caption-Abschluss bestätigen
+Nächster Schritt: Claim-Brainstorm Runde 3; falls nichts zündet, Claim parken und mit Phase 6 weitermachen
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -233,8 +233,8 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
-- Bio (Entwurf, 116 Zeichen; final mit Name und Warteliste-Link):
-  > Nicht jeder Stack ist ein Hack 🧬
+- Bio (Entwurf; final mit Name und Warteliste-Link):
+  > [Claim-Zeile offen – muss Peptide und Longevity abdecken, nicht nur Peptide]
   > Peptide, Longevity & dein Körper: was wirklich in dir wirkt und was nur gut klingt.
 - Bio-Regeln: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht, aber keine Fachwörter (z. B. „Rezeptor“). Nicht: „Hype“, Auto-/Maschinen-Vergleiche
 - Intro / Kernbotschaft: {{…}}
