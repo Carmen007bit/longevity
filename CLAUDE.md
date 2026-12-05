@@ -7,15 +7,15 @@ Der Name ist bewusst zurückgestellt (Phase 4); bis dahin steht `[MARKE]` als Pl
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 5 – USP, Claim, Bio, Kernbotschaft (Phase 4 zurückgestellt bis nach Phase 6)
-Nächster Schritt: Claim-Brainstorm Runde 3; falls nichts zündet, Claim parken und mit Phase 6 weitermachen
+Aktuelle Phase: 6 – Content-Säulen und Kanäle (Phase 4 zurückgestellt bis nach Phase 6)
+Nächster Schritt: Rechtsrahmen kurz prüfen, dann Säulen-Vorschlag
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
 - [x] Phase 2 – Vorbild- und Marktanalyse (2026-12-02, Details: `analyse/vorbilder.md`)
 - [x] Phase 3 – Positionierung (Interview) (2026-12-02)
 - [ ] Phase 4 – Name, Handles, Domain
-- [ ] Phase 5 – USP, Claim, Bio, Intro
+- [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05; Claim-Zeile und Anzeigename geparkt bis Phase 4)
 - [ ] Phase 6 – Content-Säulen und Kanäle
 - [ ] Phase 7 – Dokumentation: Positionierung + Fahrplan
 - [ ] Phase 8 – Datenbasis: Content-Datenbank
@@ -234,10 +234,11 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   - Verpackung: spannend erzählt, Animation statt Gesicht
   - Frauen-Perspektive: kein fester Teil der Note; nur erwähnen, wenn die Studien das Geschlecht der Teilnehmenden ausweisen und Claude es in der Quelle geprüft hat
 - Bio (Entwurf; final mit Name und Warteliste-Link):
-  > [Claim-Zeile offen – muss Peptide und Longevity abdecken, nicht nur Peptide]
+  > [Claim-Zeile geparkt bis zum Namen – Favoriten: „Biologie statt Bullshit“, „(Mehr) Wissen statt Bullshit“, „Deine Zellen, deine Entscheidung“]
   > Peptide, Longevity & dein Körper: was wirklich in dir wirkt und was nur gut klingt.
-- Bio-Regeln: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht, aber keine Fachwörter (z. B. „Rezeptor“). Nicht: „Hype“, Auto-/Maschinen-Vergleiche
-- Intro / Kernbotschaft: {{…}}
+- Bio-Regeln: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht, aber keine Fachwörter (z. B. „Rezeptor“). Nicht: „Hype“, Auto-/Maschinen-Vergleiche, „Klüger altern“ (altbacken), Slogans mit „wirkt“ (vergeben)
+- Kernbotschaft (Entwurf): „Erst verstehen, was in dir passiert. Dann entscheiden.“
+- Anzeigename: mit dem Namen (Phase 4)
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
 - Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
