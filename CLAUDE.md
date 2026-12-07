@@ -7,8 +7,8 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 10 – Second Brain in Notion
-Nächster Schritt: Claude legt „Marke und Regeln“ und „Anweisungen pro Tool“ im Hub an; Carmen sichert @zellpost.de und zellpost.de
+Aktuelle Phase: 11 – CI
+Nächster Schritt: Name bestätigen (Zellpost oder Ersatz) – Voraussetzung für die CI; dann Stilvorbilder sammeln; Carmen sichert @zellpost.de und zellpost.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -20,7 +20,7 @@ Nächster Schritt: Claude legt „Marke und Regeln“ und „Anweisungen pro Too
 - [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“)
 - [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellpost – Content-Datenbank“, Aktualisierung alle 2 Wochen)
 - [x] Phase 9 – Skript-Generator (2026-12-07; erster Vorschlag `skripte/2026-12-07-peptid-check-bpc157.md`, Freebie-Karussell `karussells/evidenz-leiter/`)
-- [ ] Phase 10 – Second Brain in Notion
+- [x] Phase 10 – Second Brain in Notion (2026-12-07; Hub-Unterseiten „Zellpost – Marke und Regeln“, „Zellpost – Anweisungen pro Tool“; Rollen folgen in Phase 12, Stimme in Phase 13)
 - [ ] Phase 11 – CI
 - [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
 - [ ] Phase 13 – Stimme: „So klingt Zellpost“
@@ -296,7 +296,7 @@ Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gege
 
 ### Workflow und Tools
 Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
-- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“ (mit Unterseiten „Zellpost – Positionierung und Analyse“ und „Zellpost – Fahrplan“; beide bei jeder Entscheidung mitpflegen), Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
+- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“ mit Unterseiten „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“, „Zellpost – Marke und Regeln“ (Kurzfassung für Rollen und Tools), „Zellpost – Anweisungen pro Tool“ und der „Zellpost – Content-Datenbank“ – alle bei jeder Entscheidung mitpflegen; Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
 - **Standard:** Alles in Descript und Metricool nur als Entwurf; nie automatisch einplanen oder veröffentlichen.
 - **Rollen:** Redaktion, Sparring, Skript, Produktion und Ausspielung, Auswertung (sonntagabends), ChatGPT-Rolle – je eine Notion-Seite.
 - **Fachquelle:** Science & Longevity Academy (Masterclass, Research Lab). Jede Aussage vor Veröffentlichung gegen Primärquelle prüfen.
