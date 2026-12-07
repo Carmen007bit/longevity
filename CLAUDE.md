@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 9 – Skript-Generator
-Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost.de; Carmen prüft die Muster; danach erster Skript-Vorschlag (Phase 9)
+Nächster Schritt: Carmen gibt Skript `skripte/2026-12-07-peptid-check-bpc157.md` frei; Entscheidung Freebie „Evidenz-Leiter“ und Comment-to-DM-Tool; Carmen sichert @zellpost.de und zellpost.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -257,7 +257,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Themen – Rand: Hormone nur dort, wo Peptide sie berühren (Wachstumshormon, IGF-1, Insulin, GLP-1) · Longevity-Grundlagen (Mitochondrien, Telomere, Zellalterung) · was Training, Schlaf, Ernährung an denselben Signalwegen bewirken · Ausdauersport und Regeneration · Frauenthemen (Zyklus, Östrogen/Progesteron, Perimenopause/Menopause, Eisen, RED-S)
 - Themen folgen der Academy: Start mit Masterclass 01 Peptide; 02 Female Endurance Science & Psychology und 03 Longevity Science (beide in Vorbereitung) werden später eigene Kernthemen → Name und Säulen nicht nur auf Peptide zuschneiden
 - Themen – Tabu: Dosierungen und Anwendungsprotokolle · Injektionsanleitungen · Heilversprechen · Vorher-nachher-Geschichten
-- Haltung: (1) „Das Marketing ist der Forschung voraus“ – Versprechen aus Tierstudien werden verkauft, als wären sie am Menschen belegt. (2) „Erst die Basics, dann die Feinheiten“ – Peptide zielen auf Signalwege, die Training, Schlaf und Ernährung längst beeinflussen. (3) „Frauen kommen in der Forschung zu kurz“ – die meisten Studien sind an Männern gemacht. Nebenbei: weder Hype noch Panik
+- Haltung: **neutral bis pro Peptide.** Peptide sind spannende Forschung, viele werden auf den Markt kommen – wir zeigen, was sie im Körper machen und wofür sie da sind, damit man selbst entscheidet. Nie schlechtreden, nie versprechen. Leitsätze: (1) „Erst verstehen, dann entscheiden“ – bevor man sich etwas reintut, lohnt der genaue Blick auf den Forschungsstand (Zelle → Tier → Mensch → Zulassung). (2) „Erst die Basics, dann die Feinheiten“ – Peptide setzen an Signalwegen an, die auch Training, Schlaf und Ernährung beeinflussen; das ergänzt sich. (3) „Frauen kommen in der Forschung zu kurz“ – die meisten Studien sind an Männern gemacht. Kritik richtet sich höchstens gegen übertriebene Versprechen, nie gegen Peptide selbst
 - Ton: spannend erzählt wie Kurzgesagt – Doku-Substanz, aber mitreißend, damit man dranbleibt. Einstieg mit Geschichte, Zahl oder Rätsel, dann Auflösung über die Studienlage. Kein trockener Doku-Ton. Floskeln/No-Gos: in Phase 13
 - Lieblingsformate: (1) Peptid-Check – Serie mit festem Bewertungsraster und Evidenz-Note (Zelle/Tier/Mensch) (2) Hype-Story – wie wurde X zum Hype, von Entdeckung bis Studienlage (3) News-Einordnung in 60 s (4) „Ihr habt gefragt“ – Kommentarfragen als Folgereel (5) Karussell als Spickzettel zum Speichern
 
@@ -287,7 +287,7 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
 1. **Regulierungs-News zu Peptiden** bringt den größten passenden Ausreißer (sciencemomscicomm, FDA/Washington Post, Faktor 18,0) → Säule 2 hat Priorität, News-Regel 24–48 h einhalten.
 2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4) → Comment-to-DM mit Spickzettel als Freebie früh einführen.
-3. **„Marketing vs. Wissenschaft“** funktioniert bei Peptiden auch für große Accounts (peterattiamd „BPC-157: great marketing, not great science“, Faktor 3,3, 693 Kommentare; sciencemomscicomm „You’re the trial“, 16 s, Faktor 13,0) → passt 1:1 zu unserer Haltung (1).
+3. **Peptid-Einordnung** funktioniert auch bei großen Accounts (peterattiamd BPC-157, Faktor 3,3, 693 Kommentare; sciencemomscicomm, Faktor 13,0) – dort meist kritisch gerahmt; wir übernehmen nur die Mechanik (ein Peptid, klare Einordnung), nicht den skeptischen Ton.
 4. **Bewertungsraster mit Zahl im Hook** („X von 10“) trägt eine ganze Serie (Trissler: Top-5 alle Bewertungen, Faktor 2,4–6,2) → Evidenz-Note als Zahl/Stufe in den Hook.
 5. **Frage ans Publikum als Einstieg** treibt Kommentare (quarks.de „Uhrumstellung abschaffen: ja oder nein?“ 4.437 Kommentare) → jede Caption endet mit einer echten Frage.
 6. **Influencer-Behauptung einordnen** (quarks.de Alleingeburten 2,5; maithink Heilpraktiker 2,7) und **Nuance-Hook** (Kurzgesagt „komplizierter als processed = bad“ 3,5) funktionieren im deutschen Wissenschaftsmarkt.
