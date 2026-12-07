@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 11 – CI
-Nächster Schritt: Carmen wählt zwischen B1, B2, B3 (Mockups in `ci/`), dann Details (Untertitel, Highlights, Profilbild); Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
+Nächster Schritt: Highlight-Namen und Profilbild bestätigen, dann Evidenz-Leiter-Karussell auf B2 umstellen und CI in Notion „Marke und Regeln“ vervollständigen; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -279,10 +279,29 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 - YouTube Shorts → zusätzliche Reichweite → dieselben Reels, kein Mehraufwand außer Upload → Säulen 1–4
 - TikTok → vorerst nicht (Peptid-Suchsperre seit Oktober 2026); nach 2–3 Monaten neu prüfen
 
-### CI
-- Vorgaben: edel und seriös, aber nah und sympathisch; grelle Akzente erlaubt, wenn sie zum Gesamtbild passen; Überschriften-Schrift soll zu einem Instagram-Story-Stil passen, damit Carmens eigene Stories gleich aussehen (Instagram nennt die Schriften hinter den Stilen nicht; Bodoni Moda ≈ Stil „Elegant“, laut Kapwing-Vergleich [Likely])
+### CI (Richtung B2 „Mikroskop Couture“, entschieden 2026-12-07; Mockups `ci/variationen.html`, `ci/richtung-B2.png`)
+- Wirkung: edel und seriös, aber nah und sympathisch; dunkel wie unter dem Mikroskop, leuchtende Akzente sparsam
 - Abgrenzung (Regel 8): nicht Teal #103030 + Gelb #F8D800 (Smarthirn), nicht Aubergine #1B0F1F + Korallpink #FF6B8B und nicht Fraunces + Inter (Carmen kann KI)
-- Richtung: B Mikroskop (dunkel: Tiefsee #0A0F26, Fluoreszenz-Cyan #3FE6FF, Zellgrün #B4FF4F als kleiner Punkt), edler als der erste Entwurf; Variationen zur Auswahl (2026-12-07, `ci/variationen.html`): B1 mit Instrument Serif + Manrope · B2 mit Bodoni Moda + Manrope · B3 dunkle Cover, helle Karussells (Mineralweiß, Limette), Instrument Serif + Manrope
+
+| Name | Hex | Einsatz |
+| --- | --- | --- |
+| Tiefsee | #080C20 | Hintergrund Cover, Karussell, Einzelbild |
+| Fläche | #121834 | Karten, Kästen, Evidenz-Leiter-Zeilen |
+| Fluoreszenz-Cyan | #3FE6FF | Akzent: kursives Schlüsselwort, Marker, erfüllte Evidenz-Stufen, Leuchtkreise |
+| Zellgrün | #B4FF4F | nur kleiner Punkt oder Detail (Profilbild, Lichtfleck), nie Fläche oder Text |
+| Weiß | #F1F3FA | Text auf dunklem Grund, Untertitel |
+| Nebel | #8C93B5 | Etiketten, Nebentext, Handle |
+
+- **Schriften:** Überschriften Bodoni Moda 500, wichtigstes Wort kursiv in Cyan; Fließtext, Etiketten, Untertitel Manrope (500–700). Etiketten in Großbuchstaben, weit gesperrt. Beide Google Fonts, kostenlos
+- **Eigene Stories (Carmen):** Überschrift im Instagram-Stil „Elegant“, Text in „Classic“ oder „Modern“; Farben per Pipette (Cyan, Tiefsee). Instagram nennt die Schriften hinter den Stilen nicht; „Elegant“ ist ebenfalls eine kontrastreiche Serifenschrift [Likely] – mit einem Story-Screenshot gegenprüfen
+- **Hervorhebung:** pro Folie ein Wort kursiv in Cyan; Cyan-Marker (Fläche) höchstens ein Wort pro Folie
+- **Evidenz-Leiter:** erfüllt = Cyan gefüllt mit Haken, erste Studien = halb gefüllt, offen = Kreis in Nebel
+- **Deko:** feine Leuchtkreise und weicher Cyan-Schein, sparsam; keine harten Verläufe, keine Emojis
+- **Reel:** Untertitel Manrope Bold, Weiß, max. 2 Zeilen, unten im sicheren Bereich, Schlüsselwort in Cyan; Trigger-Overlays (Hook, Aha, Evidenz-Note) in Bodoni Moda; B-Roll dunkel, mikroskopisch
+- **Formate:** Reel-Cover 1080 × 1920 (Serien-Etikett, Hook, Mini-Leiter, Handle, Hinweis „Information, keine Anwendungsempfehlung“) · Karussell 1080 × 1350 (Etikett mit Folienzahl, Wortmarke „Zell*quelle*“ unten) · Einzelbild 1080 × 1080
+- **Wortmarke:** „Zell“ in Weiß, „quelle“ kursiv in Cyan, Bodoni Moda
+- **Profilbild (Entwurf):** Monogramm „Zq“ in Bodoni, feiner Cyan-Ring, Zellgrün-Punkt
+- **Highlight-Cover (Entwurf, `ci/highlights-B2.png`):** dunkler Kreis, ein Wort in Bodoni kursiv; Freebie als einziger Cyan-Kreis
 
 ### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
 Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
