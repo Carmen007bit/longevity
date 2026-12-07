@@ -7,8 +7,8 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 8 – Datenbasis: Content-Datenbank
-Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost.de; Claude legt „Zellpost – Content-Datenbank“ in Notion an und füllt sie mit den Vorbild-Reels
+Aktuelle Phase: 9 – Skript-Generator
+Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost.de; Carmen prüft die Muster; danach erster Skript-Vorschlag (Phase 9)
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -18,7 +18,7 @@ Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost
 - [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05)
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
 - [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“)
-- [ ] Phase 8 – Datenbasis: Content-Datenbank
+- [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellpost – Content-Datenbank“, Aktualisierung alle 2 Wochen)
 - [ ] Phase 9 – Skript-Generator
 - [ ] Phase 10 – Second Brain in Notion
 - [ ] Phase 11 – CI
@@ -283,13 +283,16 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 ### CI
 {{…}}
 
-### Muster aus den Daten (Stand 2026-12-02, Vorbildanalyse – noch keine eigenen Daten)
-- Bewertungs-/Noten-Serien sind das stärkste wiederholbare Format im deutschen Gesundheitsmarkt (Trissler, Faktor bis 9)
-- News-Einordnung zu Peptid-Regulierung bringt die größten Ausreißer (sciencemomscicomm, Faktor 12,9)
-- Nuance-Hook „komplizierter als X = schlecht“ funktioniert faceless (Kurzgesagt, Faktor 3,4)
-- Kommentarfragen als Folgereel („Ihr habt gefragt …“) – Community ohne Fragerunden
-- Masse ohne Format trägt nicht (Niddam: 29 Reels/Woche, Median 122)
-- Länge der starken Fach-Accounts: 60–85 s
+### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
+Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
+1. **Regulierungs-News zu Peptiden** bringt den größten passenden Ausreißer (sciencemomscicomm, FDA/Washington Post, Faktor 18,0) → Säule 2 hat Priorität, News-Regel 24–48 h einhalten.
+2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4) → Comment-to-DM mit Spickzettel als Freebie früh einführen.
+3. **„Marketing vs. Wissenschaft“** funktioniert bei Peptiden auch für große Accounts (peterattiamd „BPC-157: great marketing, not great science“, Faktor 3,3, 693 Kommentare; sciencemomscicomm „You’re the trial“, 16 s, Faktor 13,0) → passt 1:1 zu unserer Haltung (1).
+4. **Bewertungsraster mit Zahl im Hook** („X von 10“) trägt eine ganze Serie (Trissler: Top-5 alle Bewertungen, Faktor 2,4–6,2) → Evidenz-Note als Zahl/Stufe in den Hook.
+5. **Frage ans Publikum als Einstieg** treibt Kommentare (quarks.de „Uhrumstellung abschaffen: ja oder nein?“ 4.437 Kommentare) → jede Caption endet mit einer echten Frage.
+6. **Influencer-Behauptung einordnen** (quarks.de Alleingeburten 2,5; maithink Heilpraktiker 2,7) und **Nuance-Hook** (Kurzgesagt „komplizierter als processed = bad“ 3,5) funktionieren im deutschen Wissenschaftsmarkt.
+7. **Länge:** starke Fachreels 40–90 s; sehr kurze Statement-Reels (8–16 s) als gelegentliche Ausreißer.
+- Nicht übertragbar: Humor-Skits (Auer, Faktor 147), Werbung/Eigenwerbung, Masse ohne Format (Niddam, Median 273).
 
 ### Workflow und Tools
 Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
@@ -308,7 +311,7 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 | Descript | Schnitt, Voiceover, Reel-Entwürfe |
 | Metricool | Entwürfe, Ausspielung nur auf ausdrücklichen Auftrag – eigene Marke anlegen |
 | Google Drive | Bildordner für Metricool |
-| Apify | Vergleichs-Reels in die Content-Datenbank (Token als `APIFY_TOKEN` in der Cloud-Umgebung) |
+| Apify | Vergleichs-Reels in die Content-Datenbank, alle 2 Wochen (Token als `APIFY_TOKEN` in der Cloud-Umgebung). Accounts: dr.markustrissler, sciencemomscicomm, kurzgesagt, doc.alexauer, nathalieniddam, quarks.de, maithink, doktorwhatson, nicknorwitz, peterattiamd |
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)
