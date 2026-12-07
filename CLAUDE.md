@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 9 – Skript-Generator
-Nächster Schritt: Carmen gibt Skript `skripte/2026-12-07-peptid-check-bpc157.md` frei; Entscheidung Freebie „Evidenz-Leiter“ und Comment-to-DM-Tool; Carmen sichert @zellpost.de und zellpost.de
+Nächster Schritt: Carmen prüft Karussell `karussells/evidenz-leiter/` und entscheidet den Comment-to-DM-Weg; Carmen sichert @zellpost.de und zellpost.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -333,5 +333,5 @@ Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gege
 - Plattform-Risiken (Recherche 2026-12-05): TikTok sperrt seit Oktober 2026 Suchen nach einzelnen Peptid-Namen (BPC-157, Retatrutide, Semaglutide; laut The Verge), verbietet Vermarktung/Zugang zu regulierten Substanzen; ob reine Aufklärung betroffen ist, unklar. YouTube: keine peptid-spezifischen Sperren gefunden, allgemeine Medical-Misinformation-Regeln gelten. Instagram: nur ein Einzelbericht über Drosselung
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
-- DM-Betreuung bei 5 h/Monat: Automatisierung (Comment-to-DM-Tool) festlegen
+- Comment-to-DM: Ziel des Keywords festlegen (Recherche 2026-12-07: ManyChat Free nur 25 aktive Kontakte/Monat, E-Mail erst ab Pro; Empfehlung: ManyChat → DM mit Freebie-Link + E-Mail-Liste als Warteliste; Telegram/Skool erst zur Masterclass)
 - Zeitbudget: 4 Beiträge/Woche ≈ 17/Monat; bei ca. 20 min Freigabe je Beitrag ≈ 5–6 h/Monat – leicht über dem Budget; nach 4 Wochen messen
