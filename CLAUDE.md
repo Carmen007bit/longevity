@@ -280,7 +280,7 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 - TikTok → vorerst nicht (Peptid-Suchsperre seit Oktober 2026); nach 2–3 Monaten neu prüfen
 
 ### CI
-- Vorgaben: edel und seriös, aber nah und sympathisch; grelle Akzente erlaubt, wenn sie zum Gesamtbild passen
+- Vorgaben: edel und seriös, aber nah und sympathisch; grelle Akzente erlaubt, wenn sie zum Gesamtbild passen; Überschriften-Schrift soll zu einem Instagram-Story-Stil passen, damit Carmens eigene Stories gleich aussehen (Instagram nennt die Schriften hinter den Stilen nicht; Bodoni Moda ≈ Stil „Elegant“, laut Kapwing-Vergleich [Likely])
 - Abgrenzung (Regel 8): nicht Teal #103030 + Gelb #F8D800 (Smarthirn), nicht Aubergine #1B0F1F + Korallpink #FF6B8B und nicht Fraunces + Inter (Carmen kann KI)
 - Richtung: B Mikroskop (dunkel: Tiefsee #0A0F26, Fluoreszenz-Cyan #3FE6FF, Zellgrün #B4FF4F als kleiner Punkt), edler als der erste Entwurf; Variationen zur Auswahl (2026-12-07, `ci/variationen.html`): B1 mit Instrument Serif + Manrope · B2 mit Bodoni Moda + Manrope · B3 dunkle Cover, helle Karussells (Mineralweiß, Limette), Instrument Serif + Manrope
 
