@@ -1,4 +1,4 @@
-# CLAUDE.md – Markenaufbau: Zellpost (Longevity-Erklärkanal)
+# CLAUDE.md – Markenaufbau: Zellquelle (Longevity-Erklärkanal)
 
 Vorlage für den Aufbau einer Marke von null bis zur laufenden Content Engine.
 Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest sie bei jedem Start und aktualisiert sie nach jeder Entscheidung.
@@ -8,22 +8,22 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 11 – CI
-Nächster Schritt: Name bestätigen (Zellpost oder Ersatz) – Voraussetzung für die CI; dann Stilvorbilder sammeln; Carmen sichert @zellpost.de und zellpost.de
+Nächster Schritt: Stilvorbilder sammeln (frisch, ästhetisch, elegant), dann 2–3 CI-Richtungen mit Mockups; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
 - [x] Phase 2 – Vorbild- und Marktanalyse (2026-12-02, Details: `analyse/vorbilder.md`)
 - [x] Phase 3 – Positionierung (Interview) (2026-12-02)
-- [x] Phase 4 – Name, Handles, Domain (2026-12-07; Zellpost als Arbeitstitel, Sicherung offen)
+- [x] Phase 4 – Name, Handles, Domain (2026-12-07; Zellquelle, Sicherung offen)
 - [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05)
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
-- [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“)
-- [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellpost – Content-Datenbank“, Aktualisierung alle 2 Wochen)
+- [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellquelle – Positionierung und Analyse“, „Zellquelle – Fahrplan“)
+- [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellquelle – Content-Datenbank“, Aktualisierung alle 2 Wochen)
 - [x] Phase 9 – Skript-Generator (2026-12-07; erster Vorschlag `skripte/2026-12-07-peptid-check-bpc157.md`, Freebie-Karussell `karussells/evidenz-leiter/`)
-- [x] Phase 10 – Second Brain in Notion (2026-12-07; Hub-Unterseiten „Zellpost – Marke und Regeln“, „Zellpost – Anweisungen pro Tool“; Rollen folgen in Phase 12, Stimme in Phase 13)
+- [x] Phase 10 – Second Brain in Notion (2026-12-07; Hub-Unterseiten „Zellquelle – Marke und Regeln“, „Zellquelle – Anweisungen pro Tool“; Rollen folgen in Phase 12, Stimme in Phase 13)
 - [ ] Phase 11 – CI
 - [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
-- [ ] Phase 13 – Stimme: „So klingt Zellpost“
+- [ ] Phase 13 – Stimme: „So klingt Zellquelle“
 - [ ] Phase 14 – Wochenrhythmus: Redaktion + Auswertung
 - [ ] Phase 15 – Monetarisierung und Lead-Ziel
 
@@ -38,7 +38,7 @@ Nächster Schritt: Name bestätigen (Zellpost oder Ersatz) – Voraussetzung fü
 5. **Kommunikation:** Wichtigsten oder unbequemen Punkt zuerst, kein Lob, keine Füllphrasen. Zentrale Aussagen mit [Certain]/[Likely]/[Guessing] markieren.
 6. **Fakten prüfen.** Zahlen, Studien, Tool-Features und Handle-Verfügbarkeit nie aus dem Gedächtnis als sicher ausgeben.
 7. **Nichts veröffentlichen ohne Carmens Freigabe.**
-8. **Marken nicht vermischen.** Zellpost bleibt getrennt von Smarthirn und „Carmen kann KI“.
+8. **Marken nicht vermischen.** Zellquelle bleibt getrennt von Smarthirn und „Carmen kann KI“.
 9. Nach jeder Entscheidung: diesen Status-Block und den passenden Abschnitt unten aktualisieren.
 
 ---
@@ -109,12 +109,12 @@ Reihenfolge der Fragen:
 
 ## Phase 8 – Datenbasis: Content-Datenbank
 **Wenn noch keine Datenbank existiert:**
-1. In Notion eine Datenbank „Zellpost – Content-Datenbank“ anlegen. Felder:
+1. In Notion eine Datenbank „Zellquelle – Content-Datenbank“ anlegen. Felder:
    - Account · Link · Plattform · Datum · Views · Likes · Kommentare · Shares/Saves
    - Median-Views des Accounts · **Performance-Faktor** (Views ÷ Median)
    - Hook (Text) · Format (Talking Head / Screen-Demo / Story / Trend / Karussell) · Thema · Säule
    - CTA / Keyword · Transkript
-   - **Passung Zellpost** (hoch / mittel / niedrig)
+   - **Passung Zellquelle** (hoch / mittel / niedrig)
 2. Top-Accounts aus Phase 2 per Scraper (z. B. Apify Instagram Reel Scraper) einlesen und regelmäßig aktualisieren.
 3. Claude bewertet Passung und Säule.
 4. **Muster ableiten:** Welche Hooks, Formate und CTAs haben die höchsten Faktoren? Was passt nicht zur Zielgruppe?
@@ -140,9 +140,9 @@ Auslöser: „Schlag mir das nächste Video/den nächsten Post vor“ (optional 
 Für LinkedIn/B2B-Marken: Format statt Reel → Post, Karussell, Bild; sonst gleiche Logik.
 
 ## Phase 10 – Second Brain in Notion
-**Wenn noch kein Hub existiert:** Seite „Zellpost – Second Brain“ anlegen mit diesen Unterseiten:
+**Wenn noch kein Hub existiert:** Seite „Zellquelle – Second Brain“ anlegen mit diesen Unterseiten:
 - **Marke und Regeln** (Phasen 3–6 + CI-Kurzfassung)
-- **So klingt Zellpost** (Stimme, Beispiele, Wörter, die passen / nie)
+- **So klingt Zellquelle** (Stimme, Beispiele, Wörter, die passen / nie)
 - **Rollen** – je eine Seite pro Rolle (Phase 12)
 - **Anweisungen pro Tool** (z. B. Bild-/Video-KI, Schnitt)
 - Verknüpfungen: Redaktionsplan, Content-Datenbank, Fahrplan, Positionierung
@@ -175,7 +175,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 
 **Tools:** siehe „Workflow und Tools“ unten.
 
-## Phase 13 – Stimme: „So klingt Zellpost“
+## Phase 13 – Stimme: „So klingt Zellquelle“
 - Carmen liefert eigene Texte (geschrieben und gesprochen) als Beispiele.
 - Gesprochener Text aus dem Schnitt-Tool und als „Stil-Vorbild“ markierte Beiträge (nur von Carmen) laufen hier ein.
 - Daraus: Satzlänge, Lieblingswörter, typische Wendungen, No-Gos.
@@ -227,15 +227,14 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
-- **Name: Zellpost (Arbeitstitel, Stand 2026-12-07)** – kann bis Phase 11 (CI) noch ersetzt werden. Suchrichtung für Alternativen: deutsch, ehrlich/klar, echter Begriff mit Doppelsinn (wie Botenstoff); nicht altbacken, nicht albern, nicht englisch. Kanal ≠ Academy; Academy-Name offen
+- **Name: Zellquelle** (entschieden 2026-12-07) – Doppelsinn: Quelle wie frisches Wasser/Klarheit und wissenschaftliche Quelle hinter jeder Evidenz-Note. Web-Recherche 2026-12-07: keine gleichnamige Marke, Website oder aktiver Account gefunden; Markenregister (DPMA, EUIPO) noch nicht direkt geprüft. Kanal ≠ Academy; Academy-Name offen
 - Handles und Domain – Name, Handle und Domain identisch (Check 2026-12-07: Instagram via Apify, YouTube via URL, Domain via RDAP – alle frei):
   | Was | Handle / Adresse | Status |
   | --- | --- | --- |
-  | Instagram | @zellpost.de (@zellpost belegt, inaktiv) | offen – sichern |
-  | YouTube | @zellpost.de | offen – sichern |
-  | Domain | zellpost.de | offen – sichern |
-  | Tippfehler-Schutz | @zellpostde (Instagram) | offen – optional |
-- Ersatzkandidaten, falls Zellpost ersetzt wird (überall frei, Stand 2026-12-07): Zellklartext; Signalstoff (.de belegt)
+  | Instagram | @zellquelle | offen – sichern |
+  | YouTube | @zellquelle | offen – sichern |
+  | Domain | zellquelle.de | offen – sichern |
+  | Schutz (optional) | @zellquellen (Instagram), zellquelle.com, zellquellen.de | offen – optional |
 - USP (Leitsatz): Wir erklären die Wissenschaft hinter Peptiden und Longevity so spannend, dass man zuhört, und so ehrlich, dass man selbst entscheiden kann. Jedes Thema bekommt eine klare Einordnung: Was ist am Menschen belegt, was nur im Tierversuch, was ist Marketing?
   - Kern: „Verstehen statt nachmachen“ – jedes Reel erklärt einen Mechanismus, nicht nur ein Ergebnis
   - Werkzeug: Evidenz-Note am Ende jedes Checks (Zelle / Tier / Mensch / zugelassen)
@@ -248,7 +247,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
   > [Link Warteliste]
 - Bio-Regeln: bleibt im Kopf (Reim, Alliteration, Augenzwinkern), sympathisch, unterfordert Kenner nicht, aber keine Fachwörter (z. B. „Rezeptor“). Nicht: „Hype“, Auto-/Maschinen-Vergleiche, „Klüger altern“ (altbacken), Slogans mit „wirkt“ (vergeben)
 - Kernbotschaft (Entwurf): „Erst verstehen, was in dir passiert. Dann entscheiden.“
-- Anzeigename (Instagram, durchsuchbar): „Zellpost | Peptide & Longevity“ (folgt dem Namen)
+- Anzeigename (Instagram, durchsuchbar): „Zellquelle | Peptide & Longevity“ (folgt dem Namen)
 - Zielgruppe: **Kern** = Biohacker/Longevity-Interessierte mit Vorwissen (nehmen Peptide oder denken darüber nach, wollen Einordnung statt Verkaufsversprechen). **Willkommen** = Neugierige ohne Vorwissen (über Hype- und News-Reels) und Ausdauersportler:innen (eigene Serie Regeneration/Mitochondrien)
 - Problem und Wunsch der Zielgruppe: (1) Überforderung – was ist Wissenschaft, was Marketing? (2) FOMO, aber Angst vor Falschem (3) Wunsch, selbst zu verstehen, was im Körper passiert (4) Misstrauen – Ärzte winken ab, Shops übertreiben; gesucht wird eine ehrliche Stimme dazwischen
 - Wissensstand: sehr gemischt (von „noch nie gehört“ bis „nimmt schon Peptide“) → Inhalte auf zwei Ebenen: Einstieg (ohne Vorwissen verständlich) und Vertiefung (Mechanismus, Studienlage); Ebene im Reel erkennbar machen
@@ -284,7 +283,7 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 {{…}}
 
 ### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
-Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
+Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
 1. **Regulierungs-News zu Peptiden** bringt den größten passenden Ausreißer (sciencemomscicomm, FDA/Washington Post, Faktor 18,0) → Säule 2 hat Priorität, News-Regel 24–48 h einhalten.
 2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4) → Comment-to-DM mit Spickzettel als Freebie früh einführen.
 3. **Peptid-Einordnung** funktioniert auch bei großen Accounts (peterattiamd BPC-157, Faktor 3,3, 693 Kommentare; sciencemomscicomm, Faktor 13,0) – dort meist kritisch gerahmt; wir übernehmen nur die Mechanik (ein Peptid, klare Einordnung), nicht den skeptischen Ton.
@@ -296,7 +295,7 @@ Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gege
 
 ### Workflow und Tools
 Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
-- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“ mit Unterseiten „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“, „Zellpost – Marke und Regeln“ (Kurzfassung für Rollen und Tools), „Zellpost – Anweisungen pro Tool“ und der „Zellpost – Content-Datenbank“ – alle bei jeder Entscheidung mitpflegen; Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
+- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“ mit Unterseiten „Zellquelle – Positionierung und Analyse“, „Zellquelle – Fahrplan“, „Zellquelle – Marke und Regeln“ (Kurzfassung für Rollen und Tools), „Zellquelle – Anweisungen pro Tool“ und der „Zellquelle – Content-Datenbank“ – alle bei jeder Entscheidung mitpflegen; Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
 - **Standard:** Alles in Descript und Metricool nur als Entwurf; nie automatisch einplanen oder veröffentlichen.
 - **Rollen:** Redaktion, Sparring, Skript, Produktion und Ausspielung, Auswertung (sonntagabends), ChatGPT-Rolle – je eine Notion-Seite.
 - **Fachquelle:** Science & Longevity Academy (Masterclass, Research Lab). Jede Aussage vor Veröffentlichung gegen Primärquelle prüfen.
@@ -324,9 +323,9 @@ Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gege
 - Keine Produkt-, Marken- oder Shopnamen bei nicht zugelassenen Peptiden, keine Wirkversprechen
 
 ### Offene Punkte
-- Name endgültig: Zellpost ist Arbeitstitel – spätestens vor Phase 11 (CI) bestätigen oder ersetzen
+- Markenregister: DPMAregister und EUIPO eSearch plus auf „Zellquelle“ prüfen (Carmen oder Fachanwältin) – vor CI-Ausgaben
 - Academy-Name
-- Handles und Domain sichern (Carmen, sofort): @zellpost.de auf Instagram und YouTube, zellpost.de
+- Handles und Domain sichern (Carmen, sofort): @zellquelle auf Instagram und YouTube, zellquelle.de
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtsrahmen (Recherche 2026-12-05, keine Rechtsberatung): § 3a HWG verbietet Werbung für zulassungspflichtige, nicht zugelassene Arzneimittel; Influencer-Reels können Werbung sein (OLG Köln, 6 U 118/24). Neutrale Einordnung ohne Produkt-/Shopbezug ist vermutlich keine Werbung – Grenze vor dem ersten Post mit einer Fachanwältin klären, besonders sobald Masterclass oder Affiliate im selben Kanal laufen
 - KI-Stimme: Art. 50 AI Act gilt seit 2. August 2026, synthetische Stimmen sind laut mehreren Ratgebern erfasst → bis zur Prüfung des Verordnungstexts jedes Reel mit KI-Stimme kennzeichnen (Meta-Label „KI-Info“ + Hinweis in der Caption)
