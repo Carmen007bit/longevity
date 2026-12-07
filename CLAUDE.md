@@ -7,8 +7,8 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 7 – Dokumentation: Positionierung + Fahrplan
-Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost.de; Claude erstellt die Dokumente „Positionierung und Analyse“ und „Fahrplan“
+Aktuelle Phase: 8 – Datenbasis: Content-Datenbank
+Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost.de; Claude legt „Zellpost – Content-Datenbank“ in Notion an und füllt sie mit den Vorbild-Reels
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -17,7 +17,7 @@ Nächster Schritt: Carmen sichert @zellpost.de (Instagram, YouTube) und zellpost
 - [x] Phase 4 – Name, Handles, Domain (2026-12-07; Zellpost als Arbeitstitel, Sicherung offen)
 - [x] Phase 5 – USP, Claim, Bio, Intro (2026-12-05)
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
-- [ ] Phase 7 – Dokumentation: Positionierung + Fahrplan
+- [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“)
 - [ ] Phase 8 – Datenbasis: Content-Datenbank
 - [ ] Phase 9 – Skript-Generator
 - [ ] Phase 10 – Second Brain in Notion
@@ -293,7 +293,7 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 
 ### Workflow und Tools
 Übernommen von „Carmen kann KI“, angepasst auf faceless. Eigene Hub-Seite, eigener Redaktionsplan, eigene Content-Datenbank – nichts mit carmenkannki teilen (Regel 8).
-- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“, Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
+- **Notion** ist der gemeinsame Stand: Hub „Longevity Academy – Second Brain“ (mit Unterseiten „Zellpost – Positionierung und Analyse“ und „Zellpost – Fahrplan“; beide bei jeder Entscheidung mitpflegen), Redaktionsplan-Datenbank, Rollen als Unterseiten. Neue Entscheidungen ersetzen alte direkt, kein Archiv.
 - **Standard:** Alles in Descript und Metricool nur als Entwurf; nie automatisch einplanen oder veröffentlichen.
 - **Rollen:** Redaktion, Sparring, Skript, Produktion und Ausspielung, Auswertung (sonntagabends), ChatGPT-Rolle – je eine Notion-Seite.
 - **Fachquelle:** Science & Longevity Academy (Masterclass, Research Lab). Jede Aussage vor Veröffentlichung gegen Primärquelle prüfen.
