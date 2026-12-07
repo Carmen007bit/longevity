@@ -7,8 +7,8 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 9 – Skript-Generator
-Nächster Schritt: Carmen prüft Karussell `karussells/evidenz-leiter/` und entscheidet den Comment-to-DM-Weg; Carmen sichert @zellpost.de und zellpost.de
+Aktuelle Phase: 10 – Second Brain in Notion
+Nächster Schritt: Claude legt „Marke und Regeln“ und „Anweisungen pro Tool“ im Hub an; Carmen sichert @zellpost.de und zellpost.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -19,7 +19,7 @@ Nächster Schritt: Carmen prüft Karussell `karussells/evidenz-leiter/` und ents
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
 - [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellpost – Positionierung und Analyse“, „Zellpost – Fahrplan“)
 - [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellpost – Content-Datenbank“, Aktualisierung alle 2 Wochen)
-- [ ] Phase 9 – Skript-Generator
+- [x] Phase 9 – Skript-Generator (2026-12-07; erster Vorschlag `skripte/2026-12-07-peptid-check-bpc157.md`, Freebie-Karussell `karussells/evidenz-leiter/`)
 - [ ] Phase 10 – Second Brain in Notion
 - [ ] Phase 11 – CI
 - [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
@@ -223,7 +223,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Ziel in 6 Monaten: 5.000 Follower auf Instagram + Warteliste für die Masterclass
 - Stimme im Reel: KI-Stimme, dazu Text-Overlays und Musik
 - Zeit: 5 Stunden pro Monat (Carmen) → Produktion muss weitgehend von Claude und den Tools kommen; Carmens Zeit geht in Freigabe und Input
-- Community: ja – Kommentare und DMs aktiv fördern (z. B. Comment-to-DM-Keywords); keine Fragerunden/Lives
+- Community: ja – Kommentare und DMs aktiv fördern; DMs beantwortet Carmen zunächst selbst, Comment-to-DM-Tool erst bei Bedarf; keine Fragerunden/Lives
 - Nicht: keine Dosierungen, kein Anti-Peptid-Bashing
 
 ### Marke
@@ -333,5 +333,5 @@ Quelle: Notion „Zellpost – Content-Datenbank“ (Top 8 je Account, ohne Gege
 - Plattform-Risiken (Recherche 2026-12-05): TikTok sperrt seit Oktober 2026 Suchen nach einzelnen Peptid-Namen (BPC-157, Retatrutide, Semaglutide; laut The Verge), verbietet Vermarktung/Zugang zu regulierten Substanzen; ob reine Aufklärung betroffen ist, unklar. YouTube: keine peptid-spezifischen Sperren gefunden, allgemeine Medical-Misinformation-Regeln gelten. Instagram: nur ein Einzelbericht über Drosselung
 - Verhältnis Bibliothek ↔ öffentlicher Kanal
 - Masterclasses 02 und 03: Lehrplanentwurf, Kapitel noch nicht ausgearbeitet – Zeitpunkt, ab dem der Kanal sie bespielt
-- Comment-to-DM: Ziel des Keywords festlegen (Recherche 2026-12-07: ManyChat Free nur 25 aktive Kontakte/Monat, E-Mail erst ab Pro; Empfehlung: ManyChat → DM mit Freebie-Link + E-Mail-Liste als Warteliste; Telegram/Skool erst zur Masterclass)
+- Comment-to-DM: Start ohne Tool – Carmen beantwortet DMs selbst, CTAs als Kommentarfrage; Automatisierung erst, wenn das DM-Volumen es verlangt (Recherche 2026-12-07: ManyChat Free nur 25 aktive Kontakte/Monat, E-Mail erst ab Pro; Kandidat: ManyChat → DM mit Freebie + Kit-Liste als Warteliste; Telegram/Skool erst zur Masterclass)
 - Zeitbudget: 4 Beiträge/Woche ≈ 17/Monat; bei ca. 20 min Freigabe je Beitrag ≈ 5–6 h/Monat – leicht über dem Budget; nach 4 Wochen messen
