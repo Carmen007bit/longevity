@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Manrope:wght@600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fff;font-family:Manrope}.p{width:1080px;height:1080px;border-radius:50%;background:#080C20;position:relative;overflow:hidden;display:grid;place-items:center}
+#all{display:flex;gap:60px;padding:50px;width:max-content;align-items:flex-start}.col{display:flex;flex-direction:column;align-items:center;gap:30px}.big{transform:scale(.5);transform-origin:top left;width:540px;height:540px}
+.sm{display:flex;gap:30px;align-items:center}.t{font-size:26px;color:#333}</style></head><body><div id="all">
+<template id="b1"><div class="p">
+ <div style="position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(63,230,255,.22) 0%,rgba(63,230,255,0) 60%)"></div>
+ <svg width="560" height="700" viewBox="0 0 560 700" style="position:relative"><defs><radialGradient id="g" cx="40%" cy="62%" r="65%"><stop offset="0" stop-color="#E9FDFF"/><stop offset=".35" stop-color="#3FE6FF"/><stop offset="1" stop-color="#0B5C78"/></radialGradient></defs>
+ <path d="M280 20 C280 20 60 300 60 450 A220 220 0 0 0 500 450 C500 300 280 20 280 20Z" fill="url(#g)"/>
+ <ellipse cx="200" cy="420" rx="45" ry="80" fill="#fff" opacity=".45" transform="rotate(20 200 420)"/>
+ <circle cx="370" cy="510" r="34" fill="#B4FF4F"/></svg></div></template>
+<template id="b2"><div class="p">
+ <div style="position:absolute;width:820px;height:820px;border-radius:50%;border:3px solid rgba(63,230,255,.55);box-shadow:0 0 120px rgba(63,230,255,.35) inset,0 0 80px rgba(63,230,255,.25)"></div>
+ <div style="position:absolute;width:560px;height:520px;border-radius:48% 52% 45% 55%;background:radial-gradient(circle at 45% 45%,rgba(63,230,255,.35),rgba(63,230,255,.06) 70%);border:2px solid rgba(63,230,255,.5)"></div>
+ <div style="position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#E9FDFF,#3FE6FF 45%,#0B5C78);box-shadow:0 0 90px rgba(63,230,255,.7)"></div>
+ <div style="position:absolute;width:56px;height:56px;border-radius:50%;background:#B4FF4F;box-shadow:0 0 40px #B4FF4F;transform:translate(190px,-170px)"></div>
+ <div style="position:absolute;width:30px;height:30px;border-radius:50%;background:#3FE6FF;opacity:.8;transform:translate(-200px,150px)"></div></div></template>
+<template id="b3"><div class="p">
+ <div style="position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(63,230,255,.2) 0%,rgba(63,230,255,0) 60%)"></div>
+ <svg width="560" height="700" viewBox="0 0 560 700" style="position:relative"><defs><radialGradient id="g3" cx="50%" cy="65%" r="60%"><stop offset="0" stop-color="#1B5E7A"/><stop offset=".7" stop-color="#0E2C4A"/><stop offset="1" stop-color="#0A1A33"/></radialGradient>
+ <radialGradient id="n3" cx="40%" cy="40%" r="60%"><stop offset="0" stop-color="#E9FDFF"/><stop offset=".5" stop-color="#3FE6FF"/><stop offset="1" stop-color="#0B8FB0"/></radialGradient><filter id="gl"><feGaussianBlur stdDeviation="14"/></filter></defs>
+ <path d="M280 20 C280 20 60 300 60 450 A220 220 0 0 0 500 450 C500 300 280 20 280 20Z" fill="url(#g3)" stroke="#3FE6FF" stroke-width="6"/>
+ <circle cx="280" cy="455" r="95" fill="#3FE6FF" opacity=".6" filter="url(#gl)"/><circle cx="280" cy="455" r="80" fill="url(#n3)"/>
+ <circle cx="390" cy="350" r="26" fill="#B4FF4F"/></svg></div></template><template id="c1"><div class="p">
+ <div style="position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(63,230,255,.18) 0%,rgba(63,230,255,0) 60%)"></div>
+ <div style="font-family:'Bodoni Moda';font-weight:500;text-align:center;line-height:.95;position:relative"><div style="font-size:250px;color:#F1F3FA">Zell</div><div style="font-size:250px;color:#3FE6FF;font-style:italic">quelle</div></div>
+ <div style="position:absolute;width:50px;height:50px;border-radius:50%;background:#B4FF4F;box-shadow:0 0 40px #B4FF4F;transform:translate(330px,-260px)"></div></div></template>
+</div>
+<script>
+const names={b1:'b) Leuchtender Tropfen',b2:'b) Zelle unter dem Mikroskop',b3:'b+) Tropfen mit Zellkern',c1:'c) Name „Zellquelle“'};
+for(const k of ['b1','b2','b3','c1']){const col=document.createElement('div');col.className='col';col.id='o'+k;
+ const big=document.createElement('div');big.style.cssText='width:540px;height:540px;overflow:hidden';const inner=document.getElementById(k).content.cloneNode(true);const w=document.createElement('div');w.className='big';w.appendChild(inner);big.appendChild(w);col.appendChild(big);
+ const sm=document.createElement('div');sm.className='sm';for(const s of [110,56]){const b=document.createElement('div');b.style.cssText=`width:${s}px;height:${s}px;overflow:hidden`;const w2=document.createElement('div');w2.style.cssText=`transform:scale(${s/1080});transform-origin:top left;width:1080px`;w2.appendChild(document.getElementById(k).content.cloneNode(true));b.appendChild(w2);sm.appendChild(b);}
+ const t=document.createElement('div');t.className='t';t.textContent=names[k]+' · so groß im Profil →';sm.prepend(t);col.appendChild(sm);document.getElementById('all').appendChild(col);
+ const full=document.createElement('div');full.id='f'+k;full.style.cssText='position:absolute;left:-5000px;top:0;width:1080px';full.appendChild(document.getElementById(k).content.cloneNode(true));document.body.appendChild(full);}
+</script></body></html>
