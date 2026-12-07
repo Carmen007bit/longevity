@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 11 – CI
-Nächster Schritt: Stilvorbilder sammeln (frisch, ästhetisch, elegant), dann 2–3 CI-Richtungen mit Mockups; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
+Nächster Schritt: Carmen wählt CI-Richtung (A Quellklar / B Mikroskop / C Ultramarin, Mockups in `ci/`), dann Details (Untertitel, Highlights, Profilbild); Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -280,7 +280,9 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 - TikTok → vorerst nicht (Peptid-Suchsperre seit Oktober 2026); nach 2–3 Monaten neu prüfen
 
 ### CI
-{{…}}
+- Vorgaben: edel und seriös, aber nah und sympathisch; grelle Akzente erlaubt, wenn sie zum Gesamtbild passen
+- Abgrenzung (Regel 8): nicht Teal #103030 + Gelb #F8D800 (Smarthirn), nicht Aubergine #1B0F1F + Korallpink #FF6B8B und nicht Fraunces + Inter (Carmen kann KI)
+- Richtungen zur Auswahl (2026-12-07, `ci/richtungen.html`): A Quellklar (hell: Mineralweiß, Tinte, Limette; Instrument Serif + Manrope) · B Mikroskop (dunkel: Tiefsee, Fluoreszenz-Cyan, Zellgrün; Space Grotesk + Manrope) · C Ultramarin (hell mit Ultramarin-Flächen, Neon-Limette; DM Serif Display + DM Sans)
 
 ### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
 Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
