@@ -7,8 +7,8 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 
 ## Projektstatus (Claude hält diesen Block aktuell)
 
-Aktuelle Phase: 11 – CI
-Nächster Schritt: Highlight-Namen und Profilbild bestätigen, dann Evidenz-Leiter-Karussell auf B2 umstellen und CI in Notion „Marke und Regeln“ vervollständigen; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de
+Aktuelle Phase: 12 – Content Engine
+Nächster Schritt: Phase 12 starten – Redaktionsplan-Datenbank in Notion, Rollen-Seiten, Tool-Ablauf; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de und lädt Profilbild hoch
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -19,9 +19,9 @@ Nächster Schritt: Highlight-Namen und Profilbild bestätigen, dann Evidenz-Leit
 - [x] Phase 6 – Content-Säulen und Kanäle (2026-12-05)
 - [x] Phase 7 – Dokumentation: Positionierung + Fahrplan (2026-12-07, Notion: „Zellquelle – Positionierung und Analyse“, „Zellquelle – Fahrplan“)
 - [x] Phase 8 – Datenbasis: Content-Datenbank (2026-12-07; Notion „Zellquelle – Content-Datenbank“, Aktualisierung alle 2 Wochen)
-- [x] Phase 9 – Skript-Generator (2026-12-07; erster Vorschlag `skripte/2026-12-07-peptid-check-bpc157.md`, Freebie-Karussell `karussells/evidenz-leiter/`)
+- [x] Phase 9 – Skript-Generator (2026-12-07; erster Vorschlag `skripte/2026-12-07-peptid-check-bpc157.md`, Freebie-Karussell `karussells/evidenz-leiter/`, im CI-Design B2)
 - [x] Phase 10 – Second Brain in Notion (2026-12-07; Hub-Unterseiten „Zellquelle – Marke und Regeln“, „Zellquelle – Anweisungen pro Tool“; Rollen folgen in Phase 12, Stimme in Phase 13)
-- [ ] Phase 11 – CI
+- [x] Phase 11 – CI (2026-12-07; Richtung B2, Dateien in `ci/export/`)
 - [ ] Phase 12 – Content Engine: Redaktionsplan, Rollen, Tools
 - [ ] Phase 13 – Stimme: „So klingt Zellquelle“
 - [ ] Phase 14 – Wochenrhythmus: Redaktion + Auswertung
@@ -300,8 +300,17 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
 - **Reel:** Untertitel Manrope Bold, Weiß, max. 2 Zeilen, unten im sicheren Bereich, Schlüsselwort in Cyan; Trigger-Overlays (Hook, Aha, Evidenz-Note) in Bodoni Moda; B-Roll dunkel, mikroskopisch
 - **Formate:** Reel-Cover 1080 × 1920 (Serien-Etikett, Hook, Mini-Leiter, Handle, Hinweis „Information, keine Anwendungsempfehlung“) · Karussell 1080 × 1350 (Etikett mit Folienzahl, Wortmarke „Zell*quelle*“ unten) · Einzelbild 1080 × 1080
 - **Wortmarke:** „Zell“ in Weiß, „quelle“ kursiv in Cyan, Bodoni Moda
-- **Profilbild (Entwurf):** Monogramm „Zq“ in Bodoni, feiner Cyan-Ring, Zellgrün-Punkt
-- **Highlight-Cover (Entwurf, `ci/highlights-B2.png`):** dunkler Kreis, ein Wort in Bodoni kursiv; Freebie als einziger Cyan-Kreis
+- **Profilbild:** Tropfen mit leuchtendem Zellkern (Tropfen = Quelle, Kern = Zelle), Cyan-Kontur, Zellgrün-Punkt, auf Tiefsee; auf allen Kanälen gleich (`ci/export/profilbild.png`)
+- **Highlight-Cover** (`ci/export/highlight-*.png`, Vorschau `ci/highlights-B2.png`): Tiefsee, ein Wort in Bodoni kursiv; Freebie als einziges in Cyan
+
+  | Name unter dem Kreis | Wort | Farbe |
+  | --- | --- | --- |
+  | Über uns | Hallo | Cyan |
+  | Peptid-Check | Check | Cyan |
+  | Evidenz-Leiter | Leiter | Weiß |
+  | Forschung | Neu | Cyan |
+  | Ihr habt gefragt | Fragen | Weiß |
+  | Spickzettel | Gratis | Tiefsee auf Cyan |
 
 ### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
 Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.

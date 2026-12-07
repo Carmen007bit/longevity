@@ -1,95 +1,98 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0f1b2d;--ink:#f6f1e7;--muted:#a9b4c4;--acc:#5fd3b5;--warm:#f2b866;--line:#2a3a54}
+:root{--bg:#080C20;--ink:#F1F3FA;--muted:#8C93B5;--acc:#3FE6FF;--warm:#F1F3FA;--line:#1E2650;--card:#121834}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#222;font-family:Inter,system-ui,sans-serif}
+body{background:#222;font-family:Manrope,system-ui,sans-serif}
 .s{width:1080px;height:1350px;background:var(--bg);color:var(--ink);padding:110px 96px;position:relative;overflow:hidden;margin:0 0 20px}
-.s:before{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(95,211,181,.18),transparent 70%)}
-.k{font-size:30px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:40px}
-h1{font-family:Fraunces,serif;font-weight:800;font-size:104px;line-height:1.02;margin-bottom:44px}
-h2{font-family:Fraunces,serif;font-weight:800;font-size:78px;line-height:1.06;margin-bottom:40px}
+.s:before{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(63,230,255,.22),transparent 70%)}
+.k{font-size:28px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:40px}
+h1 i,h2 i{color:var(--acc)}
+h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:104px;line-height:1.02;margin-bottom:44px}
+h2{font-family:'Bodoni Moda',serif;font-weight:500;font-size:78px;line-height:1.06;margin-bottom:40px}
 p{font-size:42px;line-height:1.38;color:var(--ink)}
 .m{color:var(--muted)}
-.hl{color:var(--warm)}
+.hl{color:var(--ink);font-weight:700}
+#s1 h1{font-size:96px}
+#s1 .step{padding:22px 32px}
 .foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;font-size:28px;color:var(--muted)}
 .ladder{display:flex;flex-direction:column-reverse;gap:22px;margin-top:20px}
-.step{display:flex;align-items:center;gap:30px;padding:30px 36px;border:3px solid var(--line);border-radius:26px;font-size:44px;font-weight:700}
-.step .n{font-family:Fraunces,serif;font-size:56px;color:var(--acc);width:60px}
-.step.on{border-color:var(--acc);background:rgba(95,211,181,.10)}
+.step{display:flex;align-items:center;gap:30px;padding:30px 36px;background:var(--card);border:3px solid var(--card);border-radius:26px;font-size:44px;font-weight:700}
+.step .n{font-family:'Bodoni Moda',serif;font-size:56px;color:var(--acc);width:60px}
+.step.on{border-color:var(--acc);background:rgba(63,230,255,.10)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
-.box{border:3px solid var(--line);border-radius:26px;padding:34px}
+.box{background:var(--card);border:3px solid var(--card);border-radius:26px;padding:34px}
 .box b{display:block;font-size:30px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
 .box.y b{color:var(--acc)} .box.n b{color:var(--warm)}
 .box p{font-size:36px}
-.big{font-family:Fraunces,serif;font-size:200px;line-height:1;color:var(--acc);font-weight:800}
+.big{font-family:'Bodoni Moda',serif;font-size:200px;line-height:1;color:var(--acc);font-weight:800}
 ol{margin-top:20px;counter-reset:q;list-style:none}
 ol li{font-size:46px;line-height:1.3;margin-bottom:46px;padding-left:96px;position:relative}
-ol li:before{counter-increment:q;content:counter(q);position:absolute;left:0;top:-6px;font-family:Fraunces,serif;font-size:66px;color:var(--acc)}
+ol li:before{counter-increment:q;content:counter(q);position:absolute;left:0;top:-6px;font-family:'Bodoni Moda',serif;font-size:66px;color:var(--acc)}
 .grade{display:grid;grid-template-columns:1fr auto;gap:26px 40px;font-size:50px;margin:30px 0 50px}
 .grade span:nth-child(even){font-weight:700;text-align:right}
 </style></head><body>
 
 <section class="s" id="s1">
 <div class="k">Spickzettel · Evidenz-Leiter</div>
-<h1>Ist das Peptid schon belegt?</h1>
+<h1>Ist das Peptid schon <i>belegt</i>?</h1>
 <p>So liest du die Forschung hinter jedem Post – in <span class="hl">60 Sekunden</span>.</p>
-<div class="ladder" style="margin-top:50px;width:62%">
+<div class="ladder" style="margin-top:36px;width:62%">
 <div class="step"><span class="n">1</span>Zelle</div><div class="step"><span class="n">2</span>Tier</div><div class="step"><span class="n">3</span>Mensch</div><div class="step on"><span class="n">4</span>Zulassung</div></div>
-<div class="foot"><span>@zellquelle</span><span>Wischen →</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>Wischen →</span></div></section>
 
 <section class="s" id="s2">
 <div class="k">Das Prinzip</div>
-<h2>Jede Studie steht auf einer Stufe.</h2>
+<h2>Jede Studie steht auf einer <i>Stufe</i>.</h2>
 <p>Je höher die Stufe, desto mehr weißt du darüber, was im <span class="hl">menschlichen</span> Körper passiert.</p>
 <p class="m" style="margin-top:44px">Niedrige Stufe heißt nicht „wirkt nicht“. Es heißt: Die Forschung ist noch unterwegs.</p>
-<div class="foot"><span>@zellquelle</span><span>2 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>2 / 9</span></div></section>
 
 <section class="s" id="s3">
 <div class="k">Stufe 1 · Zelle</div>
-<h2>Zellen in der Petrischale</h2>
+<h2>Zellen in der <i>Petrischale</i></h2>
 <p>Hier entdeckt die Forschung, <span class="hl">wie</span> ein Peptid wirken könnte.</p>
 <div class="row"><div class="box y"><b>Zeigt</b><p>welcher Mechanismus möglich ist</p></div><div class="box n"><b>Zeigt nicht</b><p>was im ganzen Körper passiert</p></div></div>
-<div class="foot"><span>@zellquelle</span><span>3 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>3 / 9</span></div></section>
 
 <section class="s" id="s4">
 <div class="k">Stufe 2 · Tier</div>
-<h2>Versuche an Mäusen und Ratten</h2>
+<h2>Versuche an <i>Mäusen</i> und Ratten</h2>
 <p>Das Peptid wirkt im lebenden Organismus – mit Blut, Organen, Stoffwechsel.</p>
 <div class="row"><div class="box y"><b>Zeigt</b><p>Wirkung in einem ganzen Körper</p></div><div class="box n"><b>Zeigt nicht</b><p>Dosis und Nebenwirkungen beim Menschen</p></div></div>
-<div class="foot"><span>@zellquelle</span><span>4 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>4 / 9</span></div></section>
 
 <section class="s" id="s5">
 <div class="k">Stufe 3 · Mensch</div>
-<h2>Studien mit Menschen</h2>
+<h2>Studien mit <i>Menschen</i></h2>
 <p>Vom kleinen Pilotversuch bis zur großen Studie mit Kontrollgruppe.</p>
 <div class="box" style="margin-top:40px"><b style="color:var(--acc)">Darauf achten</b><p>Wie viele Teilnehmende? · Gab es eine Placebo-Gruppe? · Waren Frauen dabei?</p></div>
-<div class="foot"><span>@zellquelle</span><span>5 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>5 / 9</span></div></section>
 
 <section class="s" id="s6">
 <div class="k">Stufe 4 · Zulassung</div>
-<h2>Eine Behörde hat geprüft</h2>
+<h2>Eine Behörde hat <i>geprüft</i></h2>
 <p>Die Arzneimittelbehörde (in der EU die EMA, in den USA die FDA) hat Nutzen, Risiken und Qualität bewertet.</p>
 <p class="m" style="margin-top:44px">Erst hier gibt es eine geprüfte Dosis, bekannte Nebenwirkungen und kontrollierte Herstellung.</p>
-<div class="foot"><span>@zellquelle</span><span>6 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>6 / 9</span></div></section>
 
 <section class="s" id="s7">
 <div class="k">Für jeden Peptid-Post</div>
-<h2>3 Fragen, bevor du etwas glaubst</h2>
+<h2>3 Fragen, bevor du etwas <i>glaubst</i></h2>
 <ol><li>An wem wurde es getestet – Zelle, Tier oder Mensch?</li><li>Wie viele Menschen waren es – und gab es Placebo?</li><li>Ist es zugelassen – oder noch in der Forschung?</li></ol>
-<div class="foot"><span>@zellquelle</span><span>7 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>7 / 9</span></div></section>
 
 <section class="s" id="s8">
 <div class="k">Beispiel · BPC-157</div>
-<h2>Spannend – und noch unterwegs</h2>
+<h2>Spannend – und noch <i>unterwegs</i></h2>
 <div class="grade"><span>Zelle</span><span style="color:var(--acc)">✔</span><span>Tier</span><span style="color:var(--acc)">✔</span><span>Mensch</span><span style="color:var(--warm)">erste Studien</span><span>Zulassung</span><span class="m">noch nicht</span></div>
 <p class="m">Erst verstehen, dann entscheiden.</p>
-<div class="foot"><span>@zellquelle</span><span>8 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>8 / 9</span></div></section>
 
 <section class="s" id="s9">
 <div class="k">Deine Zellen, deine Entscheidung.</div>
-<h2>Speicher dir die Leiter für den nächsten Peptid-Post.</h2>
+<h2>Speicher dir die <i>Leiter</i> für den nächsten Peptid-Post.</h2>
 <p>Welches Peptid sollen wir als Nächstes auf die Leiter stellen? <span class="hl">Schreib’s in die Kommentare.</span></p>
 <p class="m" style="margin-top:60px;font-size:30px">Information, keine Anwendungsempfehlung.</p>
-<div class="foot"><span>@zellquelle</span><span>9 / 9</span></div></section>
+<div class="foot"><span style="font-family:'Bodoni Moda',serif;font-size:36px;color:var(--ink)">Zell<i style="color:var(--acc)">quelle</i></span><span>9 / 9</span></div></section>
 </body></html>
