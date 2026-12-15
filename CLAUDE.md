@@ -312,12 +312,12 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
   | Ihr habt gefragt | Fragen | Weiß |
   | Spickzettel | Gratis | Tiefsee auf Cyan |
 
-### Muster aus den Daten (Stand 2026-12-07 – 10 Vorbild-Accounts, 300 Reels; noch keine eigenen Daten)
-Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-2026-12-07.csv`. Faktor = Views ÷ Median der letzten 30 Reels.
+### Muster aus den Daten (Stand 2026-12-15 – 10 Vorbild-Accounts, 2 Abrufe à 300 Reels; noch keine eigenen Daten)
+Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-<Datum>.csv` (zuletzt 2026-12-15). Faktor = Views ÷ Median der letzten 30 Reels.
 1. **Regulierungs-News zu Peptiden** bringt den größten passenden Ausreißer (sciencemomscicomm, FDA/Washington Post, Faktor 18,0) → Säule 2 hat Priorität, News-Regel 24–48 h einhalten.
 2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4) → Comment-to-DM mit Spickzettel als Freebie früh einführen.
 3. **Peptid-Einordnung** funktioniert auch bei großen Accounts (peterattiamd BPC-157, Faktor 3,3, 693 Kommentare; sciencemomscicomm, Faktor 13,0) – dort meist kritisch gerahmt; wir übernehmen nur die Mechanik (ein Peptid, klare Einordnung), nicht den skeptischen Ton.
-4. **Bewertungsraster mit Zahl im Hook** („X von 10“) trägt eine ganze Serie (Trissler: Top-5 alle Bewertungen, Faktor 2,4–6,2) → Evidenz-Note als Zahl/Stufe in den Hook.
+4. **Bewertungsraster mit Urteil im Hook** trägt eine ganze Serie – „X von 10“, Ja/Nein, Schulnote oder Rangliste (Trissler: 2026-12-07 Top-5 Faktor 2,4–6,2; 2026-12-15 sechs neue Ausreißer 2,4–9,6, Spitze „Herzinfarkt-Risiken bei Frauen, Platz 8 bis 1“ mit 9,6) → Evidenz-Note als Stufe in den Hook; Urteil schon im ersten Satz nennen („Note“, „Platz“), Auflösung am Ende. Frauen-Bezug plus Rangliste war der stärkste Treffer – passt zu Leitsatz 3, nur mit geprüfter Studienlage.
 5. **Frage ans Publikum als Einstieg** treibt Kommentare (quarks.de „Uhrumstellung abschaffen: ja oder nein?“ 4.437 Kommentare) → jede Caption endet mit einer echten Frage.
 6. **Influencer-Behauptung einordnen** (quarks.de Alleingeburten 2,5; maithink Heilpraktiker 2,7) und **Nuance-Hook** (Kurzgesagt „komplizierter als processed = bad“ 3,5) funktionieren im deutschen Wissenschaftsmarkt.
 7. **Länge:** starke Fachreels 40–90 s; sehr kurze Statement-Reels (8–16 s) als gelegentliche Ausreißer.
