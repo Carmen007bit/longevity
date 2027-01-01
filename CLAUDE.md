@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 12 – Content Engine
-Nächster Schritt: Starttermin für den ersten Post klären, BPC-157-Reel als Produktionstest; danach Rollen-Seiten und Tool-Ablauf; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de und lädt Profilbild hoch
+Nächster Schritt: Start Woche ab 2027-01-04 – Reel BPC-157 am 5.1., Karussell Evidenz-Leiter am 7.1. (geplant in Notion); Voraussetzung: Carmen sichert @zellquelle (Instagram, YouTube), lädt Profilbild und Highlights hoch, gibt beide Beiträge in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
