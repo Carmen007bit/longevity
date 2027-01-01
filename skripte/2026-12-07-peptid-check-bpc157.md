@@ -48,7 +48,7 @@ Animation: Gefäße wachsen in verletztes Gewebe ein. *(Mechanismus vor Produkti
 „Untersucht wurde das an Sehnen, Muskeln, Bändern und am Darm – mit oft beeindruckenden Ergebnissen. Deshalb ist es bei Sportlern und Biohackern so beliebt.“
 
 **Schritt 3 – wo die Forschung steht (45–57 s)**
-„Am Menschen fängt die Forschung gerade erst richtig an: Erste kleine Studien gibt es, eine größere läuft. Und in den USA hat ein FDA-Ausschuss im Sommer empfohlen, BPC-157 für Apotheken-Rezepturen wieder zuzulassen.“
+„Am Menschen fängt die Forschung gerade erst an. Es gibt erste kleine Studien, eine größere mit hundertzwanzig Teilnehmenden läuft. Und in den USA hat ein Beratergremium der FDA knapp dafür gestimmt, BPC-157 für Apotheken-Rezepturen zuzulassen. Entschieden ist das noch nicht.“ (geprüft 2027-01-01: NCT07437547 Phase II, rekrutiert, 120 geplant; PCAC Juli 2026 8-6-1, nur für Colitis ulcerosa, keine Federal-Register-Entscheidung bekannt)
 Overlay: „Mensch: erste Studien · größere Studie läuft“ *(vor Produktion prüfen)*
 
 **Forschungsstand (57–63 s)**
@@ -65,7 +65,7 @@ Sprecher-Zusatz: „Heißt: spannend – und genau deshalb lohnt sich der genaue
 - Später: Keyword **CHECK** → Spickzettel „Die Evidenz-Leiter: So liest du Peptid-Studien“ [CARMEN: freigeben, dann baut Claude es]
 
 ## Caption (Entwurf)
-Ein Peptid aus dem Magensaft, das die Forschung seit Jahren beschäftigt. 🧬 Was BPC-157 im Körper macht und wo die Forschung gerade steht.
+Ein Peptid aus dem Magensaft, das die Forschung seit Jahren beschäftigt. Was BPC-157 im Körper macht und wo die Forschung gerade steht.
 Check: Zelle ✔ · Tier ✔ · Mensch ◐ · Zugelassen – noch nicht
 Welches Peptid sollen wir als Nächstes checken?
 Information, keine Anwendungsempfehlung. Stimme mit KI erzeugt.
@@ -81,3 +81,6 @@ Information, keine Anwendungsempfehlung. Stimme mit KI erzeugt.
 3. Humanstudien: wenige kleine Pilotstudien; Phase-II-Studie NCT07437547 (120 geplant) – clinicaltrials.gov
 4. FDA-Ausschuss Juli 2026: 8-6-1 für Aufnahme in die 503A-Liste, noch nicht final – [RAPS](https://raps.org/resource/fda-advisory-committee-backs-two-controversial-peptides.html), [Healio](https://www.healio.com/news/primary-care/20260724/fda-committee-recommends-looser-restrictions-for-several-peptides)
 5. Status heute: kein zugelassenes Arzneimittel; WADA S0 – [USADA](https://www.usada.org/substance/bpc-157/)
+
+## Produktion
+Entwurf 2027-01-01: `produktion/2027-01-bpc157/` (Sprechtext `voiceover.txt`, Aufbau `bauen.py`, Overlays `overlays.html`, Video `reel-bpc157-entwurf.mp4`).
