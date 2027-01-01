@@ -9,50 +9,50 @@ Style: U,Manrope,62,&H00FAF3F1,&H00FAF3F1,&H00200C08,&H80200C08,-1,0,0,0,100,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.14,U,,0,0,0,,Sechs Peptide,
-Dialogue: 0,0:00:01.14,0:00:03.02,U,,0,0,0,,die nicht zugelassen sind
-Dialogue: 0,0:00:03.02,0:00:05.02,U,,0,0,0,,– und trotzdem lässt die US-Regierung
-Dialogue: 0,0:00:05.02,0:00:07.14,U,,0,0,0,,Apotheken sie jetzt herstellen.
-Dialogue: 0,0:00:07.14,0:00:08.50,U,,0,0,0,,Unter Bedingungen.
-Dialogue: 0,0:00:08.50,0:00:10.02,U,,0,0,0,,Was ist da passiert?
-Dialogue: 0,0:00:10.02,0:00:12.78,U,,0,0,0,,Es geht um BPC-157,
-Dialogue: 0,0:00:12.78,0:00:16.70,U,,0,0,0,,TB-500, KPV, MOTS-c,
-Dialogue: 0,0:00:16.70,0:00:18.62,U,,0,0,0,,Epitalon und Semax.
-Dialogue: 0,0:00:18.62,0:00:20.82,U,,0,0,0,,Peptide, die in der Biohacking-Szene
-Dialogue: 0,0:00:20.82,0:00:22.38,U,,0,0,0,,längst bekannt sind.
-Dialogue: 0,0:00:22.38,0:00:25.70,U,,0,0,0,,Im Juli 2026 hat ein Beratergremium
-Dialogue: 0,0:00:25.70,0:00:27.68,U,,0,0,0,,der FDA knapp dafür gestimmt,
-Dialogue: 0,0:00:27.68,0:00:30.00,U,,0,0,0,,sie auf eine Liste für Apotheken-Rezepturen
-Dialogue: 0,0:00:30.00,0:00:30.98,U,,0,0,0,,zu setzen.
-Dialogue: 0,0:00:30.98,0:00:32.74,U,,0,0,0,,Die Fachleute der FDA selbst
-Dialogue: 0,0:00:32.74,0:00:34.46,U,,0,0,0,,hatten davon abgeraten.
-Dialogue: 0,0:00:34.46,0:00:35.92,U,,0,0,0,,Ende Oktober hat dann das
-Dialogue: 0,0:00:35.92,0:00:37.48,U,,0,0,0,,US-Gesundheitsministerium
-Dialogue: 0,0:00:37.48,0:00:38.54,U,,0,0,0,,nachgelegt:
-Dialogue: 0,0:00:38.54,0:00:39.96,U,,0,0,0,,Bis diese Liste offiziell
-Dialogue: 0,0:00:39.96,0:00:41.46,U,,0,0,0,,steht, geht es nicht gegen
-Dialogue: 0,0:00:41.46,0:00:42.58,U,,0,0,0,,Apotheken vor,
-Dialogue: 0,0:00:42.58,0:00:44.62,U,,0,0,0,,die die sechs Peptide herstellen
-Dialogue: 0,0:00:44.62,0:00:46.64,U,,0,0,0,,– wenn sie zehn strenge Bedingungen
-Dialogue: 0,0:00:46.64,0:00:47.52,U,,0,0,0,,erfüllen.
-Dialogue: 0,0:00:47.52,0:00:49.64,U,,0,0,0,,Zum Beispiel geprüfte Herkunft,
-Dialogue: 0,0:00:49.64,0:00:51.48,U,,0,0,0,,ein Analysezertifikat und
-Dialogue: 0,0:00:51.48,0:00:53.40,U,,0,0,0,,die Meldung von Nebenwirkungen.
-Dialogue: 0,0:00:53.40,0:00:54.76,U,,0,0,0,,Heißt das, die Peptide sind
-Dialogue: 0,0:00:54.76,0:00:56.24,U,,0,0,0,,jetzt zugelassen?
-Dialogue: 0,0:00:56.24,0:00:56.58,U,,0,0,0,,Nein.
-Dialogue: 0,0:00:56.58,0:00:58.46,U,,0,0,0,,Es ist eine Duldung,
-Dialogue: 0,0:00:58.46,0:00:59.74,U,,0,0,0,,keine Zulassung.
-Dialogue: 0,0:00:59.74,0:01:01.32,U,,0,0,0,,Keine Behörde hat bestätigt,
-Dialogue: 0,0:01:01.32,0:01:03.36,U,,0,0,0,,dass sie wirken oder sicher sind.
-Dialogue: 0,0:01:03.36,0:01:04.56,U,,0,0,0,,Und für Deutschland ändert
-Dialogue: 0,0:01:04.56,0:01:05.94,U,,0,0,0,,sich dadurch nichts.
-Dialogue: 0,0:01:05.94,0:01:07.06,U,,0,0,0,,Was es zeigt:
-Dialogue: 0,0:01:07.06,0:01:08.64,U,,0,0,0,,Das Interesse ist so groß
-Dialogue: 0,0:01:08.64,0:01:10.00,U,,0,0,0,,geworden, dass sich die Regeln
-Dialogue: 0,0:01:10.00,0:01:10.82,U,,0,0,0,,bewegen.
-Dialogue: 0,0:01:10.82,0:01:12.52,U,,0,0,0,,Genau deshalb lohnt der Blick
-Dialogue: 0,0:01:12.52,0:01:13.72,U,,0,0,0,,auf die Forschung.
-Dialogue: 0,0:01:13.72,0:01:15.04,U,,0,0,0,,Welches der sechs Peptide
-Dialogue: 0,0:01:15.04,0:01:16.74,U,,0,0,0,,sollen wir als Nächstes checken?
-Dialogue: 0,0:01:16.74,0:01:17.93,U,,0,0,0,,Schreib’s in die Kommentare.
+Dialogue: 0,0:00:00.00,0:00:01.16,U,,0,0,0,,Sechs Peptide,
+Dialogue: 0,0:00:01.16,0:00:03.04,U,,0,0,0,,die nicht zugelassen sind
+Dialogue: 0,0:00:03.04,0:00:05.04,U,,0,0,0,,– und trotzdem lässt die US-Regierung
+Dialogue: 0,0:00:05.04,0:00:07.22,U,,0,0,0,,Apotheken sie jetzt herstellen.
+Dialogue: 0,0:00:07.22,0:00:08.66,U,,0,0,0,,Unter Bedingungen.
+Dialogue: 0,0:00:08.66,0:00:10.18,U,,0,0,0,,Was ist da passiert?
+Dialogue: 0,0:00:10.18,0:00:12.92,U,,0,0,0,,Es geht um BPC-157,
+Dialogue: 0,0:00:12.92,0:00:16.96,U,,0,0,0,,TB-500, KPV, MOTS-c,
+Dialogue: 0,0:00:16.96,0:00:19.02,U,,0,0,0,,Epitalon und Semax.
+Dialogue: 0,0:00:19.02,0:00:21.24,U,,0,0,0,,Peptide, die in der Biohacking-Szene
+Dialogue: 0,0:00:21.24,0:00:22.88,U,,0,0,0,,längst bekannt sind.
+Dialogue: 0,0:00:22.88,0:00:26.34,U,,0,0,0,,Im Juli 2026 hat ein Beratergremium
+Dialogue: 0,0:00:26.34,0:00:28.34,U,,0,0,0,,der FDA knapp dafür gestimmt,
+Dialogue: 0,0:00:28.34,0:00:30.72,U,,0,0,0,,sie auf eine Liste für Apotheken-Rezepturen
+Dialogue: 0,0:00:30.72,0:00:31.74,U,,0,0,0,,zu setzen.
+Dialogue: 0,0:00:31.74,0:00:33.54,U,,0,0,0,,Die Fachleute der FDA selbst
+Dialogue: 0,0:00:33.54,0:00:35.44,U,,0,0,0,,hatten davon abgeraten.
+Dialogue: 0,0:00:35.44,0:00:38.22,U,,0,0,0,,Im Herbst hat dann das US-Gesundheitsministerium
+Dialogue: 0,0:00:38.22,0:00:39.96,U,,0,0,0,,nachgelegt, seit Dezember
+Dialogue: 0,0:00:39.96,0:00:41.58,U,,0,0,0,,gilt es endgültig:
+Dialogue: 0,0:00:41.58,0:00:43.06,U,,0,0,0,,Bis diese Liste offiziell
+Dialogue: 0,0:00:43.06,0:00:44.64,U,,0,0,0,,steht, geht es nicht gegen
+Dialogue: 0,0:00:44.64,0:00:45.74,U,,0,0,0,,Apotheken vor,
+Dialogue: 0,0:00:45.74,0:00:47.82,U,,0,0,0,,die die sechs Peptide herstellen
+Dialogue: 0,0:00:47.82,0:00:49.46,U,,0,0,0,,– wenn sie strenge Bedingungen
+Dialogue: 0,0:00:49.46,0:00:50.46,U,,0,0,0,,erfüllen.
+Dialogue: 0,0:00:50.46,0:00:52.60,U,,0,0,0,,Zum Beispiel geprüfte Herkunft,
+Dialogue: 0,0:00:52.60,0:00:54.48,U,,0,0,0,,ein Analysezertifikat und
+Dialogue: 0,0:00:54.48,0:00:55.96,U,,0,0,0,,die Meldung von Nebenwirkungen.
+Dialogue: 0,0:00:55.96,0:00:58.00,U,,0,0,0,,Heißt das, die Peptide sind
+Dialogue: 0,0:00:58.00,0:00:59.56,U,,0,0,0,,jetzt zugelassen?
+Dialogue: 0,0:00:59.56,0:01:00.44,U,,0,0,0,,Nein.
+Dialogue: 0,0:01:00.44,0:01:01.88,U,,0,0,0,,Es ist eine Duldung,
+Dialogue: 0,0:01:01.88,0:01:03.28,U,,0,0,0,,keine Zulassung.
+Dialogue: 0,0:01:03.28,0:01:05.00,U,,0,0,0,,Keine Behörde hat bestätigt,
+Dialogue: 0,0:01:05.00,0:01:07.22,U,,0,0,0,,dass sie wirken oder sicher sind.
+Dialogue: 0,0:01:07.22,0:01:08.54,U,,0,0,0,,Und für Deutschland ändert
+Dialogue: 0,0:01:08.54,0:01:10.02,U,,0,0,0,,sich dadurch nichts.
+Dialogue: 0,0:01:10.02,0:01:11.18,U,,0,0,0,,Was es zeigt:
+Dialogue: 0,0:01:11.18,0:01:12.86,U,,0,0,0,,Das Interesse ist so groß
+Dialogue: 0,0:01:12.86,0:01:14.30,U,,0,0,0,,geworden, dass sich die Regeln
+Dialogue: 0,0:01:14.30,0:01:15.16,U,,0,0,0,,bewegen.
+Dialogue: 0,0:01:15.16,0:01:16.78,U,,0,0,0,,Genau deshalb lohnt der Blick
+Dialogue: 0,0:01:16.78,0:01:18.06,U,,0,0,0,,auf die Forschung.
+Dialogue: 0,0:01:18.06,0:01:19.38,U,,0,0,0,,Welches der sechs Peptide
+Dialogue: 0,0:01:19.38,0:01:21.06,U,,0,0,0,,sollen wir als Nächstes checken?
+Dialogue: 0,0:01:21.06,0:01:22.34,U,,0,0,0,,Schreib’s in die Kommentare.

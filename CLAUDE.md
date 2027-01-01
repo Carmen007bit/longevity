@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 12 – Content Engine
-Nächster Schritt: Woche 1 (ab 2027-01-04): Di 5.1. Reel BPC-157 · Mi 6.1. Reel Hype-Story Echse/Ozempic · Do 7.1. Karussell Evidenz-Leiter · Sa 9.1. Reel News USA (vorher Federal Register prüfen). Voraussetzung: Carmen sichert @zellquelle, richtet Profil ein, gibt alle vier in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
+Nächster Schritt: Woche 1 (ab 2027-01-04): Di 5.1. Reel BPC-157 · Mi 6.1. Reel Hype-Story Echse/Ozempic · Do 7.1. Karussell Evidenz-Leiter · Sa 9.1. Reel News USA (Stand Federal Register 23.12.2026 eingearbeitet). Voraussetzung: Carmen sichert @zellquelle, richtet Profil ein, gibt alle vier in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
