@@ -231,7 +231,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Handles und Domain – Name, Handle und Domain identisch (Check 2026-12-07: Instagram via Apify, YouTube via URL, Domain via RDAP – alle frei):
   | Was | Handle / Adresse | Status |
   | --- | --- | --- |
-  | Instagram | @zellquelle | gesichert (2027-01-01, geprüft: öffentlich, Profilbild gesetzt, noch kein Profi-Konto) |
+  | Instagram | @zellquelle | gesichert (2027-01-01; Profilbild und Bio gesetzt; offen: Anzeigename „Zellquelle \| Peptide & Longevity“ nach Instagram-Wartezeit, Umstellung auf Profi-Konto) |
   | YouTube | @zellquelle | offen – sichern |
   | Domain | zellquelle.de | offen – sichern |
   | Schutz (optional) | @zellquellen (Instagram), zellquelle.com, zellquellen.de | offen – optional |
