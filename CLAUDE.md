@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 12 – Content Engine
-Nächster Schritt: Phase 12 starten – Redaktionsplan-Datenbank in Notion, Rollen-Seiten, Tool-Ablauf; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de und lädt Profilbild hoch
+Nächster Schritt: Starttermin für den ersten Post klären, BPC-157-Reel als Produktionstest; danach Rollen-Seiten und Tool-Ablauf; Carmen sichert @zellquelle (Instagram, YouTube) und zellquelle.de und lädt Profilbild hoch
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -341,6 +341,13 @@ Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Ge
 | Metricool | Entwürfe, Ausspielung nur auf ausdrücklichen Auftrag – eigene Marke anlegen |
 | Google Drive | Bildordner für Metricool |
 | Apify | Vergleichs-Reels in die Content-Datenbank, alle 2 Wochen (Token als `APIFY_TOKEN` in der Cloud-Umgebung; Auswertung mit `analyse/werkzeuge/auswerten.py`). Accounts: dr.markustrissler, sciencemomscicomm, kurzgesagt, doc.alexauer, nathalieniddam, quarks.de, maithink, doktorwhatson, nicknorwitz, peterattiamd |
+
+### Redaktionsplan (Phase 12, angelegt 2027-01-01)
+- Notion-Datenbank „Zellquelle – Redaktionsplan“ im Hub, ein Eintrag pro Beitrag
+- **Status-Kette (faceless):** Idee → Skript fertig → In Produktion → Zur Freigabe → Freigegeben → Geplant → Veröffentlicht; „Produktionstermin“ statt Drehtermin
+- **Freigabe in Notion:** Claude setzt fertige Entwürfe auf „Zur Freigabe“; Carmen setzt „Freigegeben“ oder schreibt Änderungen in „Carmens Anmerkung“. Nur „Freigegeben“ geht als Entwurf nach Metricool
+- Zusatzfelder: Quellen (geprüfte Primärquellen), Carmens Anmerkung
+- Erste Einträge: Peptid-Check #1 BPC-157 (Skript fertig), Spickzettel Evidenz-Leiter (Zur Freigabe)
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)
