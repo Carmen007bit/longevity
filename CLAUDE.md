@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 12 – Content Engine
-Nächster Schritt: Start Woche ab 2027-01-04 – Reel BPC-157 am 5.1., Karussell Evidenz-Leiter am 7.1. (geplant in Notion); Voraussetzung: Carmen sichert @zellquelle (Instagram, YouTube), lädt Profilbild und Highlights hoch, gibt beide Beiträge in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
+Nächster Schritt: Woche 1 (ab 2027-01-04): Di 5.1. Reel BPC-157 · Mi 6.1. Reel Hype-Story Echse/Ozempic · Do 7.1. Karussell Evidenz-Leiter · Sa 9.1. Reel News USA (vorher Federal Register prüfen). Voraussetzung: Carmen sichert @zellquelle, richtet Profil ein, gibt alle vier in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -347,8 +347,8 @@ Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Ge
 - **Status-Kette (faceless):** Idee → Skript fertig → In Produktion → Zur Freigabe → Freigegeben → Geplant → Veröffentlicht; „Produktionstermin“ statt Drehtermin
 - **Freigabe in Notion:** Claude setzt fertige Entwürfe auf „Zur Freigabe“; Carmen setzt „Freigegeben“ oder schreibt Änderungen in „Carmens Anmerkung“. Nur „Freigegeben“ geht als Entwurf nach Metricool
 - Zusatzfelder: Quellen (geprüfte Primärquellen), Carmens Anmerkung
-- Erste Einträge: Peptid-Check #1 BPC-157 (Video-Entwurf, Zur Freigabe), Spickzettel Evidenz-Leiter (Zur Freigabe)
-- **Reel-Produktion – Standard für alle Reels (von Carmen bestätigt 2027-01-01, Vorlage `produktion/2027-01-bpc157/`):** Fakten neu prüfen → Sprechtext → KI-Stimme in Higgsfield (ElevenLabs v4 Turbo, Stimme „Helena“, ca. 4 Credits) → B-Roll als Higgsfield-Standbilder im Mikroskop-Look (ca. 0,75 Credits je Bild) mit langsamer Kamerafahrt → Overlays im CI-Design (HTML) → Untertitel aus Wort-Zeitstempeln (faster-whisper) → Musik-Bett in Higgsfield (ElevenLabs Music, instrumental, ca. 13 Credits für 90 s), Stimme auf −15 LUFS, Musik ca. 10 dB darunter mit Ducking, Gesamtmix ca. −15 LUFS → Zusammenbau mit ffmpeg (`bauen.py`). Video-B-Roll kostet ca. 35 Credits je 5-s-Clip – nur gezielt einsetzen
+- Woche 1 zur Freigabe: Reel BPC-157 (5.1.), Reel Hype-Story Echse/Ozempic (6.1.), Karussell Evidenz-Leiter (7.1.), Reel News USA (9.1.)
+- **Reel-Produktion – Standard für alle Reels (von Carmen bestätigt 2027-01-01, Vorlage `produktion/2027-01-bpc157/`):** Fakten neu prüfen → Sprechtext → KI-Stimme in Higgsfield (ElevenLabs v4 Turbo, Stimme „Helena“, ca. 4 Credits) → B-Roll als Higgsfield-Standbilder im Mikroskop-Look (ca. 0,75 Credits je Bild) mit langsamer Kamerafahrt → Overlays im CI-Design (HTML) → Untertitel aus Wort-Zeitstempeln (faster-whisper) → Musik-Bett in Higgsfield (ElevenLabs Music, instrumental, ca. 13 Credits für 90 s), Stimme auf −15 LUFS, Musik ca. 10 dB darunter mit Ducking, Gesamtmix ca. −15 LUFS → Zusammenbau mit ffmpeg. Gemeinsames Werkzeug `produktion/werkzeug/reel.py` (Untertitel aus dem Sprechtext, über Whisper getimt; Szenen und Einblendungen über Textstellen) plus `overlay.css`; je Reel ein Ordner mit `voiceover.txt`, `overlays.html`, `bauen.py`, `caption.md`, `cover.html`. Musik-Bett wird wiederverwendet (Markenklang, spart ca. 13 Credits je Reel) → ca. 8 Credits je Reel. Video-B-Roll kostet ca. 35 Credits je 5-s-Clip – nur gezielt einsetzen
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)
