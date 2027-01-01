@@ -312,12 +312,12 @@ News-Regel: Claude findet und bereitet vor, Carmen gibt innerhalb von 24–48 h 
   | Ihr habt gefragt | Fragen | Weiß |
   | Spickzettel | Gratis | Tiefsee auf Cyan |
 
-### Muster aus den Daten (Stand 2026-12-15 – 10 Vorbild-Accounts, 2 Abrufe à 300 Reels; noch keine eigenen Daten)
-Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-<Datum>.csv` (zuletzt 2026-12-15). Faktor = Views ÷ Median der letzten 30 Reels.
+### Muster aus den Daten (Stand 2027-01-01 – 10 Vorbild-Accounts, 3 Abrufe à 300 Reels; noch keine eigenen Daten)
+Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Gegenbeispiele Auer/Niddam), alle Reels in `analyse/daten/reels-<Datum>.csv` (zuletzt 2027-01-01). Faktor = Views ÷ Median der letzten 30 Reels.
 1. **Regulierungs-News zu Peptiden** bringt den größten passenden Ausreißer (sciencemomscicomm, FDA/Washington Post, Faktor 18,0) → Säule 2 hat Priorität, News-Regel 24–48 h einhalten.
-2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4) → Comment-to-DM mit Spickzettel als Freebie früh einführen.
+2. **Keyword-CTA mit Freebie** erzeugt Kommentar-Massen – seit 2027-01-01 auch im deutschen Markt belegt (nicknorwitz „Comment Curious“ → 8.237 bzw. 4.530 Kommentare, Faktor 27,3 / 14,4; Trissler „Kommentiere ‚Blut‘“ → 2.535 Kommentare, Faktor 4,9, zweimal gepostet; „Check“ → 316) → Comment-to-DM mit Spickzettel als Freebie früh einführen; Kommentarzahl steigt mit Keyword-CTA um das 30- bis 80-fache gegenüber Trisslers Reels mit reiner Frage.
 3. **Peptid-Einordnung** funktioniert auch bei großen Accounts (peterattiamd BPC-157, Faktor 3,3, 693 Kommentare; sciencemomscicomm, Faktor 13,0) – dort meist kritisch gerahmt; wir übernehmen nur die Mechanik (ein Peptid, klare Einordnung), nicht den skeptischen Ton.
-4. **Bewertungsraster mit Urteil im Hook** trägt eine ganze Serie – „X von 10“, Ja/Nein, Schulnote oder Rangliste (Trissler: 2026-12-07 Top-5 Faktor 2,4–6,2; 2026-12-15 sechs neue Ausreißer 2,4–9,6, Spitze „Herzinfarkt-Risiken bei Frauen, Platz 8 bis 1“ mit 9,6) → Evidenz-Note als Stufe in den Hook; Urteil schon im ersten Satz nennen („Note“, „Platz“), Auflösung am Ende. Frauen-Bezug plus Rangliste war der stärkste Treffer – passt zu Leitsatz 3, nur mit geprüfter Studienlage.
+4. **Bewertungsraster mit Urteil im Hook** trägt eine ganze Serie – „X von 10“, Ja/Nein, Schulnote oder Rangliste (Trissler: 2026-12-07 Top-5 Faktor 2,4–6,2; 2026-12-15 sechs neue Ausreißer 2,4–9,6, Spitze „Herzinfarkt-Risiken bei Frauen, Platz 8 bis 1“ mit 9,6) → Evidenz-Note als Stufe in den Hook; Urteil schon im ersten Satz nennen („Note“, „Platz“), Auflösung am Ende. Frauen-Bezug plus Rangliste war der stärkste Treffer – passt zu Leitsatz 3, nur mit geprüfter Studienlage. Varianten 2027-01-01: K.-o.-Turnier (6,8) und Bewertung zum Anlass (Weihnachten, Silvester, Neujahr: 2,4–4,6).
 5. **Frage ans Publikum als Einstieg** treibt Kommentare (quarks.de „Uhrumstellung abschaffen: ja oder nein?“ 4.437 Kommentare) → jede Caption endet mit einer echten Frage.
 6. **Influencer-Behauptung einordnen** (quarks.de Alleingeburten 2,5; maithink Heilpraktiker 2,7) und **Nuance-Hook** (Kurzgesagt „komplizierter als processed = bad“ 3,5) funktionieren im deutschen Wissenschaftsmarkt.
 7. **Länge:** starke Fachreels 40–90 s; sehr kurze Statement-Reels (8–16 s) als gelegentliche Ausreißer.
@@ -340,7 +340,7 @@ Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Ge
 | Descript | Schnitt, Voiceover, Reel-Entwürfe |
 | Metricool | Entwürfe, Ausspielung nur auf ausdrücklichen Auftrag – eigene Marke anlegen |
 | Google Drive | Bildordner für Metricool |
-| Apify | Vergleichs-Reels in die Content-Datenbank, alle 2 Wochen (Token als `APIFY_TOKEN` in der Cloud-Umgebung). Accounts: dr.markustrissler, sciencemomscicomm, kurzgesagt, doc.alexauer, nathalieniddam, quarks.de, maithink, doktorwhatson, nicknorwitz, peterattiamd |
+| Apify | Vergleichs-Reels in die Content-Datenbank, alle 2 Wochen (Token als `APIFY_TOKEN` in der Cloud-Umgebung; Auswertung mit `analyse/werkzeuge/auswerten.py`). Accounts: dr.markustrissler, sciencemomscicomm, kurzgesagt, doc.alexauer, nathalieniddam, quarks.de, maithink, doktorwhatson, nicknorwitz, peterattiamd |
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)
