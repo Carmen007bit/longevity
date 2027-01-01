@@ -348,7 +348,7 @@ Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Ge
 - **Freigabe in Notion:** Claude setzt fertige Entwürfe auf „Zur Freigabe“; Carmen setzt „Freigegeben“ oder schreibt Änderungen in „Carmens Anmerkung“. Nur „Freigegeben“ geht als Entwurf nach Metricool
 - Zusatzfelder: Quellen (geprüfte Primärquellen), Carmens Anmerkung
 - Erste Einträge: Peptid-Check #1 BPC-157 (Video-Entwurf, Zur Freigabe), Spickzettel Evidenz-Leiter (Zur Freigabe)
-- **Reel-Produktion (Test 2027-01-01, `produktion/2027-01-bpc157/`):** Fakten neu prüfen → Sprechtext → KI-Stimme in Higgsfield (ElevenLabs v4 Turbo, Stimme „Helena“, ca. 4 Credits) → B-Roll als Higgsfield-Standbilder im Mikroskop-Look (ca. 0,75 Credits je Bild) mit langsamer Kamerafahrt → Overlays im CI-Design (HTML) → Untertitel aus Wort-Zeitstempeln (faster-whisper) → Zusammenbau mit ffmpeg (`bauen.py`). Video-B-Roll kostet ca. 35 Credits je 5-s-Clip – nur gezielt einsetzen
+- **Reel-Produktion (Test 2027-01-01, `produktion/2027-01-bpc157/`):** Fakten neu prüfen → Sprechtext → KI-Stimme in Higgsfield (ElevenLabs v4 Turbo, Stimme „Helena“, ca. 4 Credits) → B-Roll als Higgsfield-Standbilder im Mikroskop-Look (ca. 0,75 Credits je Bild) mit langsamer Kamerafahrt → Overlays im CI-Design (HTML) → Untertitel aus Wort-Zeitstempeln (faster-whisper) → Musik-Bett in Higgsfield (ElevenLabs Music, instrumental, ca. 13 Credits für 90 s), Stimme auf −15 LUFS, Musik ca. 10 dB darunter mit Ducking, Gesamtmix ca. −15 LUFS → Zusammenbau mit ffmpeg (`bauen.py`). Video-B-Roll kostet ca. 35 Credits je 5-s-Clip – nur gezielt einsetzen
 
 ### Monetarisierung
 - Masterclass bewerben (Warteliste)

@@ -63,3 +63,13 @@ a_idx=len(ov)+1
 subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',';'.join(fc),'-map','[vout]','-map',f'{a_idx}:a',
   '-af','apad','-t',str(END),'-c:v','libx264','-crf','20','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','reel-bpc157-entwurf.mp4'],check=True)
 print('ok', len(chunks), 'Untertitel')
+# Musik unter die Stimme legen (leise, duckt unter der Stimme, Ausblenden am Ende)
+if os.path.exists(f'{R}/musik.mp3'):
+    af=(f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=11,apad,atrim=0:{END}[vo];[vo]asplit[vo1][vo2];"
+        f"[2:a]aresample=48000,loudnorm=I=-29:TP=-9,atrim=0:{END},afade=t=in:st=0:d=1.5,afade=t=out:st={END-2.5}:d=2.5[mu];"
+        f"[mu][vo1]sidechaincompress=threshold=0.05:ratio=4:attack=30:release=500[duck];"
+        f"[vo2][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]")
+    subprocess.run(['ffmpeg','-v','error','-y','-i','reel-bpc157-entwurf.mp4','-i',f'{R}/vo.mp3','-i',f'{R}/musik.mp3',
+      '-filter_complex',af,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','tmp/mit-musik.mp4'],check=True)
+    os.replace('tmp/mit-musik.mp4','reel-bpc157-entwurf.mp4')
+    print('Musik gemischt')
