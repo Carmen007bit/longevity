@@ -8,7 +8,7 @@ Diese Datei ist der gemeinsame Stand zwischen Carmen und Claude: Claude liest si
 ## Projektstatus (Claude hält diesen Block aktuell)
 
 Aktuelle Phase: 12 – Content Engine
-Nächster Schritt: Woche 1 (ab 2027-01-04): Di 5.1. Reel BPC-157 · Mi 6.1. Reel Hype-Story Echse/Ozempic · Do 7.1. Karussell Evidenz-Leiter · Sa 9.1. Reel News USA (Stand Federal Register 23.12.2026 eingearbeitet). Voraussetzung: Carmen sichert @zellquelle, richtet Profil ein, gibt alle vier in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
+Nächster Schritt: Woche 1 (ab 2027-01-04): Di 5.1. Reel BPC-157 · Mi 6.1. Reel Hype-Story Echse/Ozempic · Do 7.1. Karussell Evidenz-Leiter · Sa 9.1. Reel News USA (Stand Federal Register 23.12.2026 eingearbeitet). Voraussetzung: Instagram auf Creator-/Business-Konto umstellen (für Metricool), Anzeigename und Bio abstimmen, Highlights anlegen, gibt alle vier in Notion frei; Metricool-Marke „Zellquelle“ anlegen. Danach Rollen-Seiten und Tool-Ablauf
 
 - [x] Phase 0 – Bestandsaufnahme (2026-12-02)
 - [x] Phase 1 – Ziele und Rahmen (2026-12-02)
@@ -231,7 +231,7 @@ Regel: Notion enthält nur, was aktuell gilt und genutzt wird – kein Archiv.
 - Handles und Domain – Name, Handle und Domain identisch (Check 2026-12-07: Instagram via Apify, YouTube via URL, Domain via RDAP – alle frei):
   | Was | Handle / Adresse | Status |
   | --- | --- | --- |
-  | Instagram | @zellquelle | offen – sichern |
+  | Instagram | @zellquelle | gesichert (2027-01-01, geprüft: öffentlich, Profilbild gesetzt, noch kein Profi-Konto) |
   | YouTube | @zellquelle | offen – sichern |
   | Domain | zellquelle.de | offen – sichern |
   | Schutz (optional) | @zellquellen (Instagram), zellquelle.com, zellquellen.de | offen – optional |
@@ -363,7 +363,7 @@ Quelle: Notion „Zellquelle – Content-Datenbank“ (Top 8 je Account, ohne Ge
 ### Offene Punkte
 - Markenregister: DPMAregister und EUIPO eSearch plus auf „Zellquelle“ prüfen (Carmen oder Fachanwältin) – vor CI-Ausgaben
 - Academy-Name
-- Handles und Domain sichern (Carmen, sofort): @zellquelle auf Instagram und YouTube, zellquelle.de
+- Handles und Domain sichern (Carmen, sofort): @zellquelle auf YouTube, zellquelle.de
 - Affiliate Peptid-Shops: rechtlich prüfen (Werbung für nicht zugelassene Arzneimittel) und Wirkung auf Glaubwürdigkeit/Account-Risiko bewerten – vor dem ersten Shop-Link
 - Rechtsrahmen (Recherche 2026-12-05, keine Rechtsberatung): § 3a HWG verbietet Werbung für zulassungspflichtige, nicht zugelassene Arzneimittel; Influencer-Reels können Werbung sein (OLG Köln, 6 U 118/24). Neutrale Einordnung ohne Produkt-/Shopbezug ist vermutlich keine Werbung – Grenze vor dem ersten Post mit einer Fachanwältin klären, besonders sobald Masterclass oder Affiliate im selben Kanal laufen
 - KI-Stimme: Art. 50 AI Act gilt seit 2. August 2026, synthetische Stimmen sind laut mehreren Ratgebern erfasst → bis zur Prüfung des Verordnungstexts jedes Reel mit KI-Stimme kennzeichnen (Meta-Label „KI-Info“ + Hinweis in der Caption)
